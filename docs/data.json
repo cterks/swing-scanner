@@ -1,28 +1,60 @@
 {
- "run_date": "2026-11-28",
- "generated": "2026-11-28 03:54 UTC",
+ "run_date": "2026-12-01",
+ "generated": "2026-12-01 10:51 UTC",
  "scanned": 1200,
- "bench_return_60d": -4.58,
+ "bench_return_60d": -4.97,
  "candidates": [
+  {
+   "ticker": "GME",
+   "setup": "Pullback to 20-day",
+   "also": [
+    "Trend reset at 50-day"
+   ],
+   "price": 25.57,
+   "score": 0.703,
+   "business": "GameStop Corporation, Consumer Cyclical, large cap at $12.9B",
+   "reasons": [
+    "Trading 12% above its 200-day average, so the long-term trend is up",
+    "Now 0.9% above its 50-day average \u2014 closer to support than to a chase",
+    "RSI at 49 \u2014 cooled off without breaking down",
+    "Outperforming SPY by 37.9% over 60 days"
+   ],
+   "entry": 26.31,
+   "stop": 24.88,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 1.43,
+   "risk_pct": 5.44,
+   "target_2r": 29.17,
+   "target_3r": 30.6,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 25% \u2014 solidly profitable",
+    "Revenue -19% \u2014 sales are shrinking",
+    "Return on equity 16%",
+    "Debt/equity 0.71 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GME"
+  },
   {
    "ticker": "AES",
    "setup": "Volatility coil",
    "also": [],
    "price": 15.03,
-   "score": 0.69,
+   "score": 0.688,
    "business": "The AES Corporation, Utilities, large cap at $10.7B",
    "reasons": [
-    "Daily ranges have contracted to 39% of their 20-day norm \u2014 volatility is compressing",
+    "Daily ranges have contracted to 41% of their 20-day norm \u2014 volatility is compressing",
     "Holding within 10% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 69% of its 50-day average, typical of a supply pause"
    ],
    "entry": 15.04,
-   "stop": 14.97,
+   "stop": 14.98,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 0.07,
-   "risk_pct": 0.47,
-   "target_2r": 15.18,
-   "target_3r": 15.25,
+   "risk_per_share": 0.06,
+   "risk_pct": 0.4,
+   "target_2r": 15.16,
+   "target_3r": 15.22,
    "fund_grade": "Mixed",
    "fund_notes": [
     "Net margin 13% \u2014 solidly profitable",
@@ -32,140 +64,27 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:AES"
   },
   {
-   "ticker": "CDNA",
-   "setup": "Pullback to 20-day",
-   "also": [],
-   "price": 77.16,
-   "score": 0.673,
-   "business": "CareDx, Inc., Healthcare, mid cap at $4.1B",
-   "reasons": [
-    "Trading 97% above its 200-day average, so the long-term trend is up",
-    "Now 9.5% above its 50-day average \u2014 closer to support than to a chase",
-    "RSI at 54 \u2014 cooled off without breaking down",
-    "Outperforming SPY by 60.1% over 60 days"
-   ],
-   "entry": 78.66,
-   "stop": 69.48,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 9.18,
-   "risk_pct": 11.67,
-   "target_2r": 97.02,
-   "target_3r": 106.2,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 26% \u2014 solidly profitable",
-    "Revenue growing 39% year over year",
-    "Return on equity 33%",
-    "Debt/equity 0.06 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:CDNA"
-  },
-  {
-   "ticker": "RVTY",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 151.27,
-   "score": 0.659,
-   "business": "Revvity, Inc., Healthcare, large cap at $16.9B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 30% above the 200-day, so the larger trend is intact",
-    "RSI at 48 \u2014 the pullback has done real work"
-   ],
-   "entry": 152.66,
-   "stop": 141.98,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 10.68,
-   "risk_pct": 7.0,
-   "target_2r": 174.02,
-   "target_3r": 184.7,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 9% \u2014 thin but positive",
-    "Revenue up 4% \u2014 modest growth",
-    "Debt/equity 0.38 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RVTY"
-  },
-  {
-   "ticker": "TXNM",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 58.99,
-   "score": 0.632,
-   "business": "TXNM Energy, Inc., Utilities, mid cap at $6.5B",
-   "reasons": [
-    "Sitting 0.0% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 62, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
-   ],
-   "entry": 59.0,
-   "stop": 58.67,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.33,
-   "risk_pct": 0.56,
-   "target_2r": 59.66,
-   "target_3r": 59.99,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 10% \u2014 thin but positive",
-    "Revenue growing 13% year over year",
-    "Debt/equity 1.64 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:TXNM"
-  },
-  {
-   "ticker": "APA",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 46.1,
-   "score": 0.63,
-   "business": "APA Corporation, Energy, large cap at $15.5B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 18% above the 200-day, so the larger trend is intact",
-    "RSI at 49 \u2014 the pullback has done real work"
-   ],
-   "entry": 46.77,
-   "stop": 43.56,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 3.21,
-   "risk_pct": 6.86,
-   "target_2r": 53.19,
-   "target_3r": 56.4,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 23% \u2014 solidly profitable",
-    "Revenue growing 32% year over year",
-    "Return on equity 33%",
-    "Debt/equity 0.42 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:APA"
-  },
-  {
    "ticker": "HNGE",
-   "setup": "Volatility coil",
+   "setup": "Pullback to 20-day",
    "also": [
-    "Pullback to 20-day"
+    "Trend reset at 50-day"
    ],
-   "price": 111.17,
-   "score": 0.626,
-   "business": "Hinge Health, Inc., Healthcare, mid cap at $9.0B",
+   "price": 108.54,
+   "score": 0.683,
+   "business": "Hinge Health, Inc., Healthcare, mid cap at $8.8B",
    "reasons": [
-    "Daily ranges have contracted to 80% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 10% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 52% of its 50-day average, typical of a supply pause"
+    "Trading 45% above its 200-day average, so the long-term trend is up",
+    "Now 0.8% above its 50-day average \u2014 closer to support than to a chase",
+    "RSI at 46 \u2014 cooled off without breaking down",
+    "Outperforming SPY by 24.6% over 60 days"
    ],
-   "entry": 111.61,
-   "stop": 101.58,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 10.03,
-   "risk_pct": 8.99,
-   "target_2r": 131.67,
-   "target_3r": 141.7,
+   "entry": 114.56,
+   "stop": 102.63,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 11.93,
+   "risk_pct": 10.41,
+   "target_2r": 138.42,
+   "target_3r": 150.35,
    "fund_grade": "Strong",
    "fund_notes": [
     "Net margin 21% \u2014 solidly profitable",
@@ -176,59 +95,33 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:HNGE"
   },
   {
-   "ticker": "GFL",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 43.05,
-   "score": 0.621,
-   "business": "GFL Environmental Inc. Subordin, Industrials, large cap at $19.0B",
+   "ticker": "TXNM",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
+   ],
+   "price": 58.94,
+   "score": 0.661,
+   "business": "TXNM Energy, Inc., Utilities, mid cap at $6.5B",
    "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 6% above the 200-day, so the larger trend is intact",
-    "RSI at 50 \u2014 the pullback has done real work"
+    "Sitting 0.1% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 60, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 43.43,
-   "stop": 40.61,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 2.82,
-   "risk_pct": 6.49,
-   "target_2r": 49.07,
-   "target_3r": 51.89,
-   "fund_grade": "Weak",
-   "fund_notes": [
-    "Net margin -4% \u2014 currently lossmaking",
-    "Revenue growing 27% year over year",
-    "Return on equity -3% \u2014 destroying capital",
-    "Debt/equity 1.04 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GFL"
-  },
-  {
-   "ticker": "CNC",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 65.78,
-   "score": 0.617,
-   "business": "Centene Corporation, Healthcare, large cap at $32.6B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 14% above the 200-day, so the larger trend is intact",
-    "RSI at 45 \u2014 the pullback has done real work"
-   ],
-   "entry": 66.06,
-   "stop": 60.88,
+   "entry": 59.01,
+   "stop": 58.68,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 5.18,
-   "risk_pct": 7.84,
-   "target_2r": 76.42,
-   "target_3r": 81.6,
-   "fund_grade": "Limited data",
+   "risk_per_share": 0.33,
+   "risk_pct": 0.56,
+   "target_2r": 59.67,
+   "target_3r": 60.0,
+   "fund_grade": "Sound",
    "fund_notes": [
-    "Net margin 1% \u2014 thin but positive",
-    "Revenue up 0% \u2014 modest growth",
-    "Debt/equity 0.70 \u2014 moderate leverage"
+    "Net margin 10% \u2014 thin but positive",
+    "Revenue growing 13% year over year",
+    "Debt/equity 1.64 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:CNC"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:TXNM"
   },
   {
    "ticker": "HAE",
@@ -236,22 +129,22 @@
    "also": [
     "Pullback to 20-day"
    ],
-   "price": 120.88,
-   "score": 0.616,
+   "price": 120.58,
+   "score": 0.656,
    "business": "Haemonetics Corporation, Healthcare, mid cap at $5.5B",
    "reasons": [
-    "Daily ranges have contracted to 76% of their 20-day norm \u2014 volatility is compressing",
+    "Daily ranges have contracted to 75% of their 20-day norm \u2014 volatility is compressing",
     "Holding within 5% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 65% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 71% of its 50-day average, typical of a supply pause"
    ],
-   "entry": 122.67,
-   "stop": 116.26,
+   "entry": 121.41,
+   "stop": 116.32,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 6.41,
-   "risk_pct": 5.23,
-   "target_2r": 135.49,
-   "target_3r": 141.9,
+   "risk_per_share": 5.09,
+   "risk_pct": 4.19,
+   "target_2r": 131.59,
+   "target_3r": 136.68,
    "fund_grade": "Limited data",
    "fund_notes": [
     "Net margin 8% \u2014 thin but positive",
@@ -261,36 +154,147 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:HAE"
   },
   {
-   "ticker": "PK",
+   "ticker": "APA",
+   "setup": "Volatility coil",
+   "also": [],
+   "price": 46.77,
+   "score": 0.645,
+   "business": "APA Corporation, Energy, large cap at $15.7B",
+   "reasons": [
+    "Daily ranges have contracted to 69% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 11% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 79% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 47.27,
+   "stop": 44.11,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 3.16,
+   "risk_pct": 6.69,
+   "target_2r": 53.59,
+   "target_3r": 56.75,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 23% \u2014 solidly profitable",
+    "Revenue growing 32% year over year",
+    "Return on equity 33%",
+    "Debt/equity 0.42 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:APA"
+  },
+  {
+   "ticker": "MAR",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
+   ],
+   "price": 420.95,
+   "score": 0.64,
+   "business": "Marriott International, Consumer Cyclical, large cap at $108.4B",
+   "reasons": [
+    "Sitting 1.7% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 60, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 423.39,
+   "stop": 405.84,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 17.55,
+   "risk_pct": 4.15,
+   "target_2r": 458.49,
+   "target_3r": 476.04,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 35% \u2014 solidly profitable",
+    "Revenue growing 11% year over year"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:MAR"
+  },
+  {
+   "ticker": "CAKE",
+   "setup": "Volatility coil",
+   "also": [],
+   "price": 111.6,
+   "score": 0.638,
+   "business": "The Cheesecake Factory Incorpor, Consumer Cyclical, mid cap at $5.6B",
+   "reasons": [
+    "Daily ranges have contracted to 64% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 7% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 68% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 112.55,
+   "stop": 105.22,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 7.33,
+   "risk_pct": 6.51,
+   "target_2r": 127.21,
+   "target_3r": 134.54,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 5% \u2014 thin but positive",
+    "Revenue growing 14% year over year",
+    "Return on equity 42%",
+    "Debt/equity 3.74 \u2014 heavily leveraged"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:CAKE"
+  },
+  {
+   "ticker": "ACHC",
    "setup": "Volatility coil",
    "also": [
-    "Pullback to 20-day",
-    "Trend reset at 50-day"
+    "Pullback to 20-day"
    ],
-   "price": 15.97,
-   "score": 0.611,
-   "business": "Park Hotels & Resorts Inc., Real Estate, mid cap at $3.2B",
+   "price": 35.25,
+   "score": 0.638,
+   "business": "Acadia Healthcare Company, Inc., Healthcare, mid cap at $3.3B",
    "reasons": [
-    "Daily ranges have contracted to 77% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 6% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 65% of its 50-day average, typical of a supply pause"
+    "Daily ranges have contracted to 63% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 9% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
    ],
-   "entry": 16.13,
-   "stop": 15.47,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.66,
-   "risk_pct": 4.09,
-   "target_2r": 17.45,
-   "target_3r": 18.11,
+   "entry": 37.16,
+   "stop": 34.25,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 2.91,
+   "risk_pct": 7.83,
+   "target_2r": 42.98,
+   "target_3r": 45.89,
    "fund_grade": "Weak",
    "fund_notes": [
-    "Net margin -6% \u2014 currently lossmaking",
-    "Revenue -1% \u2014 sales are shrinking",
-    "Return on equity -5% \u2014 destroying capital",
-    "Debt/equity 1.38 \u2014 moderate leverage"
+    "Net margin -33% \u2014 currently lossmaking",
+    "Revenue up 5% \u2014 modest growth",
+    "Return on equity -40% \u2014 destroying capital",
+    "Debt/equity 1.12 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:PK"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:ACHC"
+  },
+  {
+   "ticker": "TEVA",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 40.12,
+   "score": 0.637,
+   "business": "Teva Pharmaceutical Industries , Healthcare, large cap at $46.8B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 13% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 40.62,
+   "stop": 37.93,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 2.69,
+   "risk_pct": 6.62,
+   "target_2r": 46.0,
+   "target_3r": 48.69,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin 3% \u2014 thin but positive",
+    "Revenue -2% \u2014 sales are shrinking",
+    "Debt/equity 2.13 \u2014 heavily leveraged"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:TEVA"
   }
  ],
  "past_runs": [
@@ -352,6 +356,7 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-12-01"
  ]
 }
