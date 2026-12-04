@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-03",
- "generated": "2026-12-03 21:32 UTC",
+ "run_date": "2026-12-04",
+ "generated": "2026-12-04 11:03 UTC",
  "scanned": 1200,
  "bench_return_60d": -2.8,
  "candidates": [
@@ -70,7 +70,7 @@
     "Daily ranges have contracted to 65% of their 20-day norm \u2014 volatility is compressing",
     "Holding within 6% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 47% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 48% of its 50-day average, typical of a supply pause"
    ],
    "entry": 158.14,
    "stop": 146.03,
@@ -206,20 +206,20 @@
     "Volatility coil"
    ],
    "price": 181.73,
-   "score": 0.581,
+   "score": 0.58,
    "business": "Agilent Technologies, Inc., Healthcare, large cap at $51.2B",
    "reasons": [
     "Sitting 1.2% below its 52-week high \u2014 a breakout is within reach",
     "RSI at 56, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 184.4,
-   "stop": 173.82,
+   "entry": 184.45,
+   "stop": 173.86,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 10.58,
+   "risk_per_share": 10.59,
    "risk_pct": 5.74,
-   "target_2r": 205.56,
-   "target_3r": 216.14,
+   "target_2r": 205.63,
+   "target_3r": 216.22,
    "fund_grade": "Strong",
    "fund_notes": [
     "Net margin 19% \u2014 solidly profitable",
@@ -290,7 +290,6 @@
   }
  ],
  "past_runs": [
-  "2026-09-10",
   "2026-09-11",
   "2026-09-14",
   "2026-09-15",
@@ -349,6 +348,7 @@
   "2026-11-28",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ]
 }
