@@ -1,28 +1,28 @@
 {
- "run_date": "2026-12-04",
- "generated": "2026-12-04 11:03 UTC",
+ "run_date": "2026-12-05",
+ "generated": "2026-12-05 03:39 UTC",
  "scanned": 1200,
- "bench_return_60d": -2.8,
+ "bench_return_60d": -3.69,
  "candidates": [
   {
    "ticker": "KOD",
    "setup": "Breakout ready",
    "also": [],
-   "price": 121.11,
-   "score": 0.623,
-   "business": "Kodiak Sciences Inc, Healthcare, mid cap at $7.9B",
+   "price": 119.03,
+   "score": 0.665,
+   "business": "Kodiak Sciences Inc, Healthcare, mid cap at $7.8B",
    "reasons": [
-    "Sitting 0.0% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 68, so it is not yet stretched",
+    "Sitting 1.7% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 65, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 121.62,
-   "stop": 106.97,
+   "entry": 123.35,
+   "stop": 109.42,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 14.65,
-   "risk_pct": 12.05,
-   "target_2r": 150.92,
-   "target_3r": 165.57,
+   "risk_per_share": 13.93,
+   "risk_pct": 11.29,
+   "target_2r": 151.21,
+   "target_3r": 165.14,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin 0% \u2014 currently lossmaking",
@@ -32,53 +32,83 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:KOD"
   },
   {
-   "ticker": "GFL",
+   "ticker": "TXN",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 42.36,
-   "score": 0.622,
-   "business": "GFL Environmental Inc. Subordin, Industrials, large cap at $18.7B",
+   "price": 282.19,
+   "score": 0.604,
+   "business": "Texas Instruments Incorporated, Technology, mega cap at $257.9B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 4% above the 200-day, so the larger trend is intact",
-    "RSI at 46 \u2014 the pullback has done real work"
+    "Still 6% above the 200-day, so the larger trend is intact",
+    "RSI at 48 \u2014 the pullback has done real work"
    ],
-   "entry": 42.67,
-   "stop": 40.72,
+   "entry": 289.85,
+   "stop": 254.99,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 1.95,
-   "risk_pct": 4.57,
-   "target_2r": 46.57,
-   "target_3r": 48.52,
-   "fund_grade": "Weak",
+   "risk_per_share": 34.86,
+   "risk_pct": 12.03,
+   "target_2r": 359.57,
+   "target_3r": 394.43,
+   "fund_grade": "Strong",
    "fund_notes": [
-    "Net margin -4% \u2014 currently lossmaking",
-    "Revenue growing 27% year over year",
-    "Return on equity -3% \u2014 destroying capital",
-    "Debt/equity 1.04 \u2014 moderate leverage"
+    "Net margin 34% \u2014 solidly profitable",
+    "Revenue growing 28% year over year",
+    "Return on equity 40%",
+    "Debt/equity 0.71 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GFL"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:TXN"
+  },
+  {
+   "ticker": "PTC",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
+   ],
+   "price": 196.5,
+   "score": 0.597,
+   "business": "PTC Inc., Technology, large cap at $21.4B",
+   "reasons": [
+    "Sitting 0.2% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 67, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 197.01,
+   "stop": 195.31,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 1.7,
+   "risk_pct": 0.86,
+   "target_2r": 200.41,
+   "target_3r": 202.11,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 38% \u2014 solidly profitable",
+    "Revenue -25% \u2014 sales are shrinking",
+    "Return on equity 29%",
+    "Debt/equity 0.53 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:PTC"
   },
   {
    "ticker": "RVTY",
    "setup": "Volatility coil",
    "also": [],
-   "price": 155.86,
-   "score": 0.602,
-   "business": "Revvity, Inc., Healthcare, large cap at $17.4B",
+   "price": 157.53,
+   "score": 0.597,
+   "business": "Revvity, Inc., Healthcare, large cap at $17.6B",
    "reasons": [
-    "Daily ranges have contracted to 65% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 6% of its 52-week high while quieting down",
+    "Daily ranges have contracted to 69% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 5% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 48% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 56% of its 50-day average, typical of a supply pause"
    ],
-   "entry": 158.14,
-   "stop": 146.03,
+   "entry": 158.03,
+   "stop": 146.78,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 12.11,
-   "risk_pct": 7.66,
-   "target_2r": 182.36,
-   "target_3r": 194.47,
+   "risk_per_share": 11.25,
+   "risk_pct": 7.12,
+   "target_2r": 180.53,
+   "target_3r": 191.78,
    "fund_grade": "Sound",
    "fund_notes": [
     "Net margin 9% \u2014 thin but positive",
@@ -88,51 +118,53 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RVTY"
   },
   {
-   "ticker": "SOLV",
-   "setup": "Trend reset at 50-day",
+   "ticker": "BRZE",
+   "setup": "Volatility coil",
    "also": [],
-   "price": 85.5,
-   "score": 0.595,
-   "business": "Solventum Corporation, Healthcare, large cap at $14.5B",
+   "price": 46.59,
+   "score": 0.597,
+   "business": "Braze, Inc., Technology, mid cap at $5.3B",
    "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 8% above the 200-day, so the larger trend is intact",
-    "RSI at 46 \u2014 the pullback has done real work"
+    "Daily ranges have contracted to 52% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 0% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 52% of its 50-day average, typical of a supply pause"
    ],
-   "entry": 85.63,
-   "stop": 82.9,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 2.73,
-   "risk_pct": 3.19,
-   "target_2r": 91.09,
-   "target_3r": 93.82,
-   "fund_grade": "Mixed",
+   "entry": 46.68,
+   "stop": 46.21,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 0.47,
+   "risk_pct": 1.01,
+   "target_2r": 47.62,
+   "target_3r": 48.09,
+   "fund_grade": "Weak",
    "fund_notes": [
-    "Net margin 2% \u2014 thin but positive",
-    "Revenue -7% \u2014 sales are shrinking",
-    "Debt/equity 1.10 \u2014 moderate leverage"
+    "Net margin -14% \u2014 currently lossmaking",
+    "Revenue growing 26% year over year",
+    "Return on equity -19% \u2014 destroying capital",
+    "Debt/equity 0.16 \u2014 conservative balance sheet"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:SOLV"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:BRZE"
   },
   {
    "ticker": "ECO",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 79.99,
-   "score": 0.589,
+   "price": 80.22,
+   "score": 0.592,
    "business": "Okeanis Eco Tankers Corp., Industrials, mid cap at $3.1B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 43% above the 200-day, so the larger trend is intact",
     "RSI at 49 \u2014 the pullback has done real work"
    ],
-   "entry": 83.11,
-   "stop": 75.3,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 7.81,
-   "risk_pct": 9.4,
-   "target_2r": 98.73,
-   "target_3r": 106.54,
+   "entry": 80.88,
+   "stop": 77.18,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 3.7,
+   "risk_pct": 4.57,
+   "target_2r": 88.28,
+   "target_3r": 91.98,
    "fund_grade": "Strong",
    "fund_notes": [
     "Net margin 61% \u2014 solidly profitable",
@@ -143,114 +175,28 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ECO"
   },
   {
-   "ticker": "AMCR",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 44.69,
-   "score": 0.589,
-   "business": "Amcor plc, Consumer Cyclical, large cap at $20.6B",
-   "reasons": [
-    "Daily ranges have contracted to 56% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 7% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
-   ],
-   "entry": 45.02,
-   "stop": 42.97,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 2.05,
-   "risk_pct": 4.55,
-   "target_2r": 49.12,
-   "target_3r": 51.17,
-   "fund_grade": "Limited data",
-   "fund_notes": [
-    "Net margin 5% \u2014 thin but positive",
-    "Revenue up 7% \u2014 modest growth",
-    "Debt/equity 1.34 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:AMCR"
-  },
-  {
-   "ticker": "VOYA",
-   "setup": "Volatility coil",
-   "also": [
-    "Pullback to 20-day"
-   ],
-   "price": 99.36,
-   "score": 0.581,
-   "business": "Voya Financial, Inc., Financial Services, mid cap at $8.9B",
-   "reasons": [
-    "Daily ranges have contracted to 58% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 5% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 77% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 99.91,
-   "stop": 94.54,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 5.37,
-   "risk_pct": 5.37,
-   "target_2r": 110.65,
-   "target_3r": 116.02,
-   "fund_grade": "Mixed",
-   "fund_notes": [
-    "Net margin 8% \u2014 thin but positive",
-    "Revenue -5% \u2014 sales are shrinking",
-    "Debt/equity 0.79 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:VOYA"
-  },
-  {
-   "ticker": "A",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 181.73,
-   "score": 0.58,
-   "business": "Agilent Technologies, Inc., Healthcare, large cap at $51.2B",
-   "reasons": [
-    "Sitting 1.2% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 56, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
-   ],
-   "entry": 184.45,
-   "stop": 173.86,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 10.59,
-   "risk_pct": 5.74,
-   "target_2r": 205.63,
-   "target_3r": 216.22,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 19% \u2014 solidly profitable",
-    "Revenue up 10% \u2014 modest growth",
-    "Return on equity 20%",
-    "Debt/equity 0.47 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:A"
-  },
-  {
    "ticker": "DAL",
    "setup": "Volatility coil",
    "also": [
-    "Pullback to 20-day"
+    "Pullback to 20-day",
+    "Trend reset at 50-day"
    ],
-   "price": 84.0,
-   "score": 0.577,
-   "business": "Delta Air Lines, Inc., Industrials, large cap at $55.3B",
+   "price": 83.38,
+   "score": 0.59,
+   "business": "Delta Air Lines, Inc., Industrials, large cap at $54.9B",
    "reasons": [
     "Daily ranges have contracted to 65% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 10% of its 52-week high while quieting down",
+    "Holding within 11% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 67% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 70% of its 50-day average, typical of a supply pause"
    ],
-   "entry": 84.48,
-   "stop": 79.16,
+   "entry": 84.5,
+   "stop": 79.21,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 5.32,
-   "risk_pct": 6.3,
-   "target_2r": 95.12,
-   "target_3r": 100.44,
+   "risk_per_share": 5.29,
+   "risk_pct": 6.26,
+   "target_2r": 95.08,
+   "target_3r": 100.37,
    "fund_grade": "Sound",
    "fund_notes": [
     "Net margin 5% \u2014 thin but positive",
@@ -261,36 +207,95 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:DAL"
   },
   {
-   "ticker": "CAKE",
-   "setup": "Trend reset at 50-day",
+   "ticker": "BILL",
+   "setup": "Volatility coil",
    "also": [],
-   "price": 106.89,
-   "score": 0.576,
-   "business": "The Cheesecake Factory Incorpor, Consumer Cyclical, mid cap at $5.3B",
+   "price": 61.99,
+   "score": 0.585,
+   "business": "BILL Holdings, Inc., Technology, mid cap at $5.3B",
    "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 26% above the 200-day, so the larger trend is intact",
-    "RSI at 45 \u2014 the pullback has done real work"
+    "Daily ranges have contracted to 22% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 6% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
    ],
-   "entry": 107.41,
-   "stop": 101.47,
+   "entry": 62.31,
+   "stop": 60.92,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 5.94,
-   "risk_pct": 5.53,
-   "target_2r": 119.29,
-   "target_3r": 125.23,
+   "risk_per_share": 1.39,
+   "risk_pct": 2.23,
+   "target_2r": 65.09,
+   "target_3r": 66.48,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 3% \u2014 thin but positive",
+    "Revenue growing 12% year over year",
+    "Debt/equity 0.57 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BILL"
+  },
+  {
+   "ticker": "VOYA",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day",
+    "Trend reset at 50-day"
+   ],
+   "price": 98.84,
+   "score": 0.582,
+   "business": "Voya Financial, Inc., Financial Services, mid cap at $8.8B",
+   "reasons": [
+    "Daily ranges have contracted to 63% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 5% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 84% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 100.22,
+   "stop": 94.88,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 5.34,
+   "risk_pct": 5.33,
+   "target_2r": 110.9,
+   "target_3r": 116.24,
    "fund_grade": "Mixed",
    "fund_notes": [
-    "Net margin 5% \u2014 thin but positive",
-    "Revenue growing 14% year over year",
-    "Return on equity 42%",
-    "Debt/equity 3.74 \u2014 heavily leveraged"
+    "Net margin 8% \u2014 thin but positive",
+    "Revenue -5% \u2014 sales are shrinking",
+    "Debt/equity 0.79 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:CAKE"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:VOYA"
+  },
+  {
+   "ticker": "BLK",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day",
+    "Trend reset at 50-day"
+   ],
+   "price": 1144.7,
+   "score": 0.578,
+   "business": "BlackRock, Inc., Financial Services, large cap at $176.8B",
+   "reasons": [
+    "Daily ranges have contracted to 70% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 7% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
+   ],
+   "entry": 1166.16,
+   "stop": 1100.86,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 65.3,
+   "risk_pct": 5.6,
+   "target_2r": 1296.76,
+   "target_3r": 1362.06,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 24% \u2014 solidly profitable",
+    "Revenue growing 19% year over year",
+    "Debt/equity 0.22 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BLK"
   }
  ],
  "past_runs": [
-  "2026-09-11",
   "2026-09-14",
   "2026-09-15",
   "2026-09-16",
@@ -349,6 +354,7 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ]
 }
