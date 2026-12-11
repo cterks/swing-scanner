@@ -1,29 +1,30 @@
 {
- "run_date": "2026-12-10",
- "generated": "2026-12-10 10:23 UTC",
+ "run_date": "2026-12-11",
+ "generated": "2026-12-11 11:34 UTC",
  "scanned": 1200,
- "bench_return_60d": -4.07,
+ "bench_return_60d": -6.47,
  "candidates": [
   {
    "ticker": "KOD",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 115.04,
-   "score": 0.76,
-   "business": "Kodiak Sciences Inc, Healthcare, mid cap at $7.5B",
-   "reasons": [
-    "Daily ranges have contracted to 68% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 5% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 50% of its 50-day average, typical of a supply pause"
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
    ],
-   "entry": 118.22,
-   "stop": 105.77,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 12.45,
-   "risk_pct": 10.53,
-   "target_2r": 143.12,
-   "target_3r": 155.57,
+   "price": 116.82,
+   "score": 0.693,
+   "business": "Kodiak Sciences Inc, Healthcare, mid cap at $7.6B",
+   "reasons": [
+    "Sitting 3.5% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 61, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 117.45,
+   "stop": 105.85,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 11.6,
+   "risk_pct": 9.88,
+   "target_2r": 140.65,
+   "target_3r": 152.25,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin 0% \u2014 currently lossmaking",
@@ -34,23 +35,23 @@
   },
   {
    "ticker": "ASH",
-   "setup": "Volatility coil",
+   "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 72.74,
-   "score": 0.646,
+   "price": 71.64,
+   "score": 0.621,
    "business": "Ashland Inc., Basic Materials, mid cap at $3.3B",
    "reasons": [
-    "Daily ranges have contracted to 43% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 6% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 11% above the 200-day, so the larger trend is intact",
+    "RSI at 47 \u2014 the pullback has done real work"
    ],
-   "entry": 73.15,
-   "stop": 70.07,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 3.08,
-   "risk_pct": 4.21,
-   "target_2r": 79.31,
-   "target_3r": 82.39,
+   "entry": 72.4,
+   "stop": 69.58,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 2.82,
+   "risk_pct": 3.9,
+   "target_2r": 78.04,
+   "target_3r": 80.86,
    "fund_grade": "Limited data",
    "fund_notes": [
     "Net margin 0% \u2014 thin but positive",
@@ -60,225 +61,80 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ASH"
   },
   {
-   "ticker": "RVTY",
+   "ticker": "VFC",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 151.54,
-   "score": 0.619,
-   "business": "Revvity, Inc., Healthcare, large cap at $16.9B",
+   "price": 17.97,
+   "score": 0.608,
+   "business": "V.F. Corporation, Consumer Cyclical, mid cap at $7.1B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 28% above the 200-day, so the larger trend is intact",
-    "RSI at 47 \u2014 the pullback has done real work"
+    "Still 7% above the 200-day, so the larger trend is intact",
+    "RSI at 40 \u2014 the pullback has done real work"
    ],
-   "entry": 155.42,
-   "stop": 145.04,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 10.38,
-   "risk_pct": 6.68,
-   "target_2r": 176.18,
-   "target_3r": 186.56,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 9% \u2014 thin but positive",
-    "Revenue up 4% \u2014 modest growth",
-    "Debt/equity 0.38 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RVTY"
-  },
-  {
-   "ticker": "TXN",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 284.52,
-   "score": 0.615,
-   "business": "Texas Instruments Incorporated, Technology, mega cap at $260.0B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 6% above the 200-day, so the larger trend is intact",
-    "RSI at 50 \u2014 the pullback has done real work"
-   ],
-   "entry": 285.51,
-   "stop": 252.1,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 33.41,
-   "risk_pct": 11.7,
-   "target_2r": 352.33,
-   "target_3r": 385.74,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 34% \u2014 solidly profitable",
-    "Revenue growing 28% year over year",
-    "Return on equity 40%",
-    "Debt/equity 0.71 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:TXN"
-  },
-  {
-   "ticker": "BRZE",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 46.71,
-   "score": 0.612,
-   "business": "Braze, Inc., Technology, mid cap at $5.3B",
-   "reasons": [
-    "Daily ranges have contracted to 51% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 0% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 40% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 46.74,
-   "stop": 46.34,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 0.4,
-   "risk_pct": 0.86,
-   "target_2r": 47.54,
-   "target_3r": 47.94,
+   "entry": 18.46,
+   "stop": 17.6,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 0.86,
+   "risk_pct": 4.66,
+   "target_2r": 20.18,
+   "target_3r": 21.04,
    "fund_grade": "Weak",
    "fund_notes": [
-    "Net margin -12% \u2014 currently lossmaking",
-    "Revenue growing 24% year over year",
-    "Return on equity -17% \u2014 destroying capital",
-    "Debt/equity 0.15 \u2014 conservative balance sheet"
+    "Net margin 4% \u2014 thin but positive",
+    "Revenue -4% \u2014 sales are shrinking",
+    "Return on equity 21%",
+    "Debt/equity 2.46 \u2014 heavily leveraged"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:BRZE"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:VFC"
   },
   {
-   "ticker": "XOM",
+   "ticker": "EOG",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 163.31,
-   "score": 0.606,
-   "business": "ExxonMobil Holdings Corporation, Energy, mega cap at $666.2B",
+   "price": 147.93,
+   "score": 0.582,
+   "business": "EOG Resources, Inc., Energy, large cap at $76.7B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 5% above the 200-day, so the larger trend is intact",
-    "RSI at 48 \u2014 the pullback has done real work"
+    "RSI at 44 \u2014 the pullback has done real work"
    ],
-   "entry": 164.45,
-   "stop": 158.63,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 5.82,
-   "risk_pct": 3.54,
-   "target_2r": 176.09,
-   "target_3r": 181.91,
+   "entry": 151.38,
+   "stop": 146.45,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 4.93,
+   "risk_pct": 3.26,
+   "target_2r": 161.24,
+   "target_3r": 166.17,
    "fund_grade": "Strong",
    "fund_notes": [
-    "Net margin 10% \u2014 solidly profitable",
-    "Revenue growing 33% year over year",
-    "Return on equity 16%",
-    "Debt/equity 0.13 \u2014 conservative balance sheet"
+    "Net margin 28% \u2014 solidly profitable",
+    "Revenue growing 43% year over year",
+    "Return on equity 26%",
+    "Debt/equity 0.25 \u2014 conservative balance sheet"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:XOM"
-  },
-  {
-   "ticker": "PTC",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 196.85,
-   "score": 0.606,
-   "business": "PTC Inc., Technology, large cap at $21.5B",
-   "reasons": [
-    "Sitting 0.0% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 67, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
-   ],
-   "entry": 197.04,
-   "stop": 195.28,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 1.76,
-   "risk_pct": 0.89,
-   "target_2r": 200.56,
-   "target_3r": 202.32,
-   "fund_grade": "Mixed",
-   "fund_notes": [
-    "Net margin 38% \u2014 solidly profitable",
-    "Revenue -25% \u2014 sales are shrinking",
-    "Return on equity 29%",
-    "Debt/equity 0.53 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:PTC"
-  },
-  {
-   "ticker": "MANE",
-   "setup": "Pullback to 20-day",
-   "also": [
-    "Trend reset at 50-day"
-   ],
-   "price": 129.7,
-   "score": 0.598,
-   "business": "Veradermics, Incorporated, Healthcare, mid cap at $5.5B",
-   "reasons": [
-    "Trading 26% above its 200-day average, so the long-term trend is up",
-    "Now 0.1% above its 50-day average \u2014 closer to support than to a chase",
-    "RSI at 49 \u2014 cooled off without breaking down",
-    "Outperforming SPY by 28.9% over 60 days"
-   ],
-   "entry": 132.35,
-   "stop": 121.26,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 11.09,
-   "risk_pct": 8.38,
-   "target_2r": 154.53,
-   "target_3r": 165.62,
-   "fund_grade": "Weak",
-   "fund_notes": [
-    "Net margin 0% \u2014 currently lossmaking",
-    "Return on equity -23% \u2014 destroying capital",
-    "Debt/equity 0.05 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:MANE"
-  },
-  {
-   "ticker": "NVS",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 156.54,
-   "score": 0.598,
-   "business": "Novartis AG, Healthcare, mega cap at $295.6B",
-   "reasons": [
-    "Daily ranges have contracted to 64% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 5% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 81% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 157.19,
-   "stop": 151.62,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 5.57,
-   "risk_pct": 3.54,
-   "target_2r": 168.33,
-   "target_3r": 173.9,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 17% \u2014 solidly profitable",
-    "Revenue up 5% \u2014 modest growth",
-    "Return on equity 24%",
-    "Debt/equity 1.29 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:NVS"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:EOG"
   },
   {
    "ticker": "BJ",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 102.28,
-   "score": 0.596,
-   "business": "BJ's Wholesale Club Holdings, I, Consumer Defensive, large cap at $12.9B",
+   "price": 103.23,
+   "score": 0.58,
+   "business": "BJ's Wholesale Club Holdings, I, Consumer Defensive, large cap at $13.0B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 7% above the 200-day, so the larger trend is intact",
-    "RSI at 46 \u2014 the pullback has done real work"
+    "Still 8% above the 200-day, so the larger trend is intact",
+    "RSI at 49 \u2014 the pullback has done real work"
    ],
-   "entry": 103.17,
-   "stop": 96.54,
+   "entry": 103.52,
+   "stop": 96.94,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 6.63,
-   "risk_pct": 6.43,
-   "target_2r": 116.43,
-   "target_3r": 123.06,
+   "risk_per_share": 6.58,
+   "risk_pct": 6.36,
+   "target_2r": 116.68,
+   "target_3r": 123.26,
    "fund_grade": "Sound",
    "fund_notes": [
     "Net margin 3% \u2014 thin but positive",
@@ -287,10 +143,146 @@
     "Debt/equity 1.10 \u2014 moderate leverage"
    ],
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BJ"
+  },
+  {
+   "ticker": "GPN",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 86.48,
+   "score": 0.576,
+   "business": "Global Payments Inc., Industrials, large cap at $22.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 9% above the 200-day, so the larger trend is intact",
+    "RSI at 41 \u2014 the pullback has done real work"
+   ],
+   "entry": 91.18,
+   "stop": 85.37,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 5.81,
+   "risk_pct": 6.37,
+   "target_2r": 102.8,
+   "target_3r": 108.61,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin -11% \u2014 currently lossmaking",
+    "Revenue growing 64% year over year",
+    "Debt/equity 0.99 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GPN"
+  },
+  {
+   "ticker": "CVX",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 210.08,
+   "score": 0.571,
+   "business": "Chevron Corporation, Energy, mega cap at $409.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 7% above the 200-day, so the larger trend is intact",
+    "RSI at 44 \u2014 the pullback has done real work"
+   ],
+   "entry": 213.54,
+   "stop": 208.72,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 4.82,
+   "risk_pct": 2.26,
+   "target_2r": 223.18,
+   "target_3r": 228.0,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 12% \u2014 solidly profitable",
+    "Revenue growing 35% year over year",
+    "Debt/equity 0.17 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:CVX"
+  },
+  {
+   "ticker": "SYNA",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 115.49,
+   "score": 0.568,
+   "business": "Synaptics Incorporated, Technology, mid cap at $4.6B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 8% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 115.96,
+   "stop": 114.49,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 1.47,
+   "risk_pct": 1.27,
+   "target_2r": 118.9,
+   "target_3r": 120.37,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin -41% \u2014 currently lossmaking",
+    "Revenue up 0% \u2014 modest growth",
+    "Return on equity -42% \u2014 destroying capital",
+    "Debt/equity 0.96 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SYNA"
+  },
+  {
+   "ticker": "COP",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 135.2,
+   "score": 0.565,
+   "business": "ConocoPhillips, Energy, large cap at $159.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 9% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 137.69,
+   "stop": 134.04,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 3.65,
+   "risk_pct": 2.65,
+   "target_2r": 144.99,
+   "target_3r": 148.64,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 17% \u2014 solidly profitable",
+    "Revenue growing 29% year over year",
+    "Return on equity 18%",
+    "Debt/equity 0.35 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:COP"
+  },
+  {
+   "ticker": "MRK",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 139.48,
+   "score": 0.563,
+   "business": "Merck & Company, Inc., Healthcare, mega cap at $343.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 8% above the 200-day, so the larger trend is intact",
+    "RSI at 44 \u2014 the pullback has done real work"
+   ],
+   "entry": 142.15,
+   "stop": 138.35,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 3.8,
+   "risk_pct": 2.67,
+   "target_2r": 149.75,
+   "target_3r": 153.55,
+   "fund_grade": "Limited data",
+   "fund_notes": [
+    "Net margin 4% \u2014 thin but positive",
+    "Revenue up 5% \u2014 modest growth",
+    "Debt/equity 1.20 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:MRK"
   }
  ],
  "past_runs": [
-  "2026-09-17",
   "2026-09-18",
   "2026-09-21",
   "2026-09-22",
@@ -349,6 +341,7 @@
   "2026-12-05",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ]
 }
