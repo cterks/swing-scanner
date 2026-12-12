@@ -1,8 +1,8 @@
 {
- "run_date": "2026-12-11",
- "generated": "2026-12-11 11:34 UTC",
+ "run_date": "2026-12-12",
+ "generated": "2026-12-12 11:51 UTC",
  "scanned": 1200,
- "bench_return_60d": -6.47,
+ "bench_return_60d": -7.29,
  "candidates": [
   {
    "ticker": "KOD",
@@ -10,21 +10,21 @@
    "also": [
     "Volatility coil"
    ],
-   "price": 116.82,
-   "score": 0.693,
-   "business": "Kodiak Sciences Inc, Healthcare, mid cap at $7.6B",
+   "price": 118.65,
+   "score": 0.67,
+   "business": "Kodiak Sciences Inc, Healthcare, mid cap at $7.8B",
    "reasons": [
-    "Sitting 3.5% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 61, so it is not yet stretched",
+    "Sitting 2.0% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 63, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 117.45,
-   "stop": 105.85,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 11.6,
-   "risk_pct": 9.88,
-   "target_2r": 140.65,
-   "target_3r": 152.25,
+   "entry": 120.37,
+   "stop": 107.95,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 12.42,
+   "risk_pct": 10.32,
+   "target_2r": 145.21,
+   "target_3r": 157.63,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin 0% \u2014 currently lossmaking",
@@ -37,21 +37,21 @@
    "ticker": "ASH",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 71.64,
-   "score": 0.621,
+   "price": 71.7,
+   "score": 0.625,
    "business": "Ashland Inc., Basic Materials, mid cap at $3.3B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 11% above the 200-day, so the larger trend is intact",
     "RSI at 47 \u2014 the pullback has done real work"
    ],
-   "entry": 72.4,
-   "stop": 69.58,
+   "entry": 72.02,
+   "stop": 69.96,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 2.82,
-   "risk_pct": 3.9,
-   "target_2r": 78.04,
-   "target_3r": 80.86,
+   "risk_per_share": 2.06,
+   "risk_pct": 2.86,
+   "target_2r": 76.14,
+   "target_3r": 78.2,
    "fund_grade": "Limited data",
    "fund_notes": [
     "Net margin 0% \u2014 thin but positive",
@@ -61,80 +61,24 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ASH"
   },
   {
-   "ticker": "VFC",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 17.97,
-   "score": 0.608,
-   "business": "V.F. Corporation, Consumer Cyclical, mid cap at $7.1B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 7% above the 200-day, so the larger trend is intact",
-    "RSI at 40 \u2014 the pullback has done real work"
-   ],
-   "entry": 18.46,
-   "stop": 17.6,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.86,
-   "risk_pct": 4.66,
-   "target_2r": 20.18,
-   "target_3r": 21.04,
-   "fund_grade": "Weak",
-   "fund_notes": [
-    "Net margin 4% \u2014 thin but positive",
-    "Revenue -4% \u2014 sales are shrinking",
-    "Return on equity 21%",
-    "Debt/equity 2.46 \u2014 heavily leveraged"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:VFC"
-  },
-  {
-   "ticker": "EOG",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 147.93,
-   "score": 0.582,
-   "business": "EOG Resources, Inc., Energy, large cap at $76.7B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 5% above the 200-day, so the larger trend is intact",
-    "RSI at 44 \u2014 the pullback has done real work"
-   ],
-   "entry": 151.38,
-   "stop": 146.45,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 4.93,
-   "risk_pct": 3.26,
-   "target_2r": 161.24,
-   "target_3r": 166.17,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 28% \u2014 solidly profitable",
-    "Revenue growing 43% year over year",
-    "Return on equity 26%",
-    "Debt/equity 0.25 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:EOG"
-  },
-  {
    "ticker": "BJ",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 103.23,
-   "score": 0.58,
-   "business": "BJ's Wholesale Club Holdings, I, Consumer Defensive, large cap at $13.0B",
+   "price": 102.21,
+   "score": 0.61,
+   "business": "BJ's Wholesale Club Holdings, I, Consumer Defensive, large cap at $12.9B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 8% above the 200-day, so the larger trend is intact",
-    "RSI at 49 \u2014 the pullback has done real work"
+    "Still 7% above the 200-day, so the larger trend is intact",
+    "RSI at 46 \u2014 the pullback has done real work"
    ],
-   "entry": 103.52,
-   "stop": 96.94,
+   "entry": 104.3,
+   "stop": 98.47,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 6.58,
-   "risk_pct": 6.36,
-   "target_2r": 116.68,
-   "target_3r": 123.26,
+   "risk_per_share": 5.83,
+   "risk_pct": 5.59,
+   "target_2r": 115.96,
+   "target_3r": 121.79,
    "fund_grade": "Sound",
    "fund_notes": [
     "Net margin 3% \u2014 thin but positive",
@@ -145,24 +89,136 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BJ"
   },
   {
+   "ticker": "VFC",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 18.1,
+   "score": 0.6,
+   "business": "V.F. Corporation, Consumer Cyclical, mid cap at $7.1B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 8% above the 200-day, so the larger trend is intact",
+    "RSI at 41 \u2014 the pullback has done real work"
+   ],
+   "entry": 19.0,
+   "stop": 17.6,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 1.4,
+   "risk_pct": 7.37,
+   "target_2r": 21.8,
+   "target_3r": 23.2,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin 4% \u2014 thin but positive",
+    "Revenue -4% \u2014 sales are shrinking",
+    "Return on equity 21%",
+    "Debt/equity 2.46 \u2014 heavily leveraged"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:VFC"
+  },
+  {
+   "ticker": "VRTX",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 521.38,
+   "score": 0.588,
+   "business": "Vertex Pharmaceuticals Incorpor, Healthcare, large cap at $132.2B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 7% above the 200-day, so the larger trend is intact",
+    "RSI at 44 \u2014 the pullback has done real work"
+   ],
+   "entry": 533.73,
+   "stop": 508.73,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 25.0,
+   "risk_pct": 4.68,
+   "target_2r": 583.73,
+   "target_3r": 608.73,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 31% \u2014 solidly profitable",
+    "Revenue growing 12% year over year",
+    "Return on equity 21%",
+    "Debt/equity 0.31 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:VRTX"
+  },
+  {
+   "ticker": "UHS",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 178.02,
+   "score": 0.582,
+   "business": "Universal Health Services, Inc., Healthcare, large cap at $10.3B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 3% above the 200-day, so the larger trend is intact",
+    "RSI at 46 \u2014 the pullback has done real work"
+   ],
+   "entry": 180.6,
+   "stop": 169.07,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 11.53,
+   "risk_pct": 6.38,
+   "target_2r": 203.66,
+   "target_3r": 215.19,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 8% \u2014 thin but positive",
+    "Revenue up 5% \u2014 modest growth",
+    "Return on equity 20%",
+    "Debt/equity 0.80 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:UHS"
+  },
+  {
+   "ticker": "IQV",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 255.74,
+   "score": 0.577,
+   "business": "IQVIA Holdings, Inc., Healthcare, large cap at $42.1B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 17% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 260.86,
+   "stop": 242.87,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 17.99,
+   "risk_pct": 6.9,
+   "target_2r": 296.84,
+   "target_3r": 314.83,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 8% \u2014 thin but positive",
+    "Revenue up 8% \u2014 modest growth",
+    "Return on equity 21%",
+    "Debt/equity 2.40 \u2014 heavily leveraged"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:IQV"
+  },
+  {
    "ticker": "GPN",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 86.48,
-   "score": 0.576,
-   "business": "Global Payments Inc., Industrials, large cap at $22.9B",
+   "price": 86.78,
+   "score": 0.573,
+   "business": "Global Payments Inc., Industrials, large cap at $23.0B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 9% above the 200-day, so the larger trend is intact",
     "RSI at 41 \u2014 the pullback has done real work"
    ],
-   "entry": 91.18,
-   "stop": 85.37,
+   "entry": 88.67,
+   "stop": 85.36,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 5.81,
-   "risk_pct": 6.37,
-   "target_2r": 102.8,
-   "target_3r": 108.61,
+   "risk_per_share": 3.31,
+   "risk_pct": 3.73,
+   "target_2r": 95.29,
+   "target_3r": 98.6,
    "fund_grade": "Mixed",
    "fund_notes": [
     "Net margin -11% \u2014 currently lossmaking",
@@ -172,118 +228,63 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GPN"
   },
   {
-   "ticker": "CVX",
-   "setup": "Trend reset at 50-day",
+   "ticker": "KNTK",
+   "setup": "Volatility coil",
    "also": [],
-   "price": 210.08,
-   "score": 0.571,
-   "business": "Chevron Corporation, Energy, mega cap at $409.9B",
+   "price": 56.61,
+   "score": 0.573,
+   "business": "Kinetik Holdings Inc., Energy, mid cap at $9.8B",
    "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 7% above the 200-day, so the larger trend is intact",
-    "RSI at 44 \u2014 the pullback has done real work"
+    "Daily ranges have contracted to 58% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 5% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
    ],
-   "entry": 213.54,
-   "stop": 208.72,
+   "entry": 57.87,
+   "stop": 55.19,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 4.82,
-   "risk_pct": 2.26,
-   "target_2r": 223.18,
-   "target_3r": 228.0,
+   "risk_per_share": 2.68,
+   "risk_pct": 4.63,
+   "target_2r": 63.23,
+   "target_3r": 65.91,
    "fund_grade": "Strong",
    "fund_notes": [
-    "Net margin 12% \u2014 solidly profitable",
-    "Revenue growing 35% year over year",
-    "Debt/equity 0.17 \u2014 conservative balance sheet"
+    "Net margin 29% \u2014 solidly profitable",
+    "Revenue growing 23% year over year",
+    "Return on equity 21%",
+    "Debt/equity 1.39 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:CVX"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:KNTK"
   },
   {
-   "ticker": "SYNA",
-   "setup": "Trend reset at 50-day",
+   "ticker": "PTC",
+   "setup": "Breakout ready",
    "also": [],
-   "price": 115.49,
+   "price": 196.2,
    "score": 0.568,
-   "business": "Synaptics Incorporated, Technology, mid cap at $4.6B",
+   "business": "PTC Inc., Technology, large cap at $21.4B",
    "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 8% above the 200-day, so the larger trend is intact",
-    "RSI at 45 \u2014 the pullback has done real work"
+    "Sitting 0.4% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 62, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 115.96,
-   "stop": 114.49,
+   "entry": 196.75,
+   "stop": 195.8,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 1.47,
-   "risk_pct": 1.27,
-   "target_2r": 118.9,
-   "target_3r": 120.37,
-   "fund_grade": "Weak",
+   "risk_per_share": 0.95,
+   "risk_pct": 0.48,
+   "target_2r": 198.65,
+   "target_3r": 199.6,
+   "fund_grade": "Mixed",
    "fund_notes": [
-    "Net margin -41% \u2014 currently lossmaking",
-    "Revenue up 0% \u2014 modest growth",
-    "Return on equity -42% \u2014 destroying capital",
-    "Debt/equity 0.96 \u2014 moderate leverage"
+    "Net margin 38% \u2014 solidly profitable",
+    "Revenue -25% \u2014 sales are shrinking",
+    "Return on equity 29%",
+    "Debt/equity 0.53 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SYNA"
-  },
-  {
-   "ticker": "COP",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 135.2,
-   "score": 0.565,
-   "business": "ConocoPhillips, Energy, large cap at $159.9B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 9% above the 200-day, so the larger trend is intact",
-    "RSI at 45 \u2014 the pullback has done real work"
-   ],
-   "entry": 137.69,
-   "stop": 134.04,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 3.65,
-   "risk_pct": 2.65,
-   "target_2r": 144.99,
-   "target_3r": 148.64,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 17% \u2014 solidly profitable",
-    "Revenue growing 29% year over year",
-    "Return on equity 18%",
-    "Debt/equity 0.35 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:COP"
-  },
-  {
-   "ticker": "MRK",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 139.48,
-   "score": 0.563,
-   "business": "Merck & Company, Inc., Healthcare, mega cap at $343.9B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 8% above the 200-day, so the larger trend is intact",
-    "RSI at 44 \u2014 the pullback has done real work"
-   ],
-   "entry": 142.15,
-   "stop": 138.35,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 3.8,
-   "risk_pct": 2.67,
-   "target_2r": 149.75,
-   "target_3r": 153.55,
-   "fund_grade": "Limited data",
-   "fund_notes": [
-    "Net margin 4% \u2014 thin but positive",
-    "Revenue up 5% \u2014 modest growth",
-    "Debt/equity 1.20 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:MRK"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:PTC"
   }
  ],
  "past_runs": [
-  "2026-09-18",
   "2026-09-21",
   "2026-09-22",
   "2026-09-23",
@@ -342,6 +343,7 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ]
 }
