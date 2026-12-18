@@ -1,8 +1,8 @@
 {
- "run_date": "2026-12-17",
- "generated": "2026-12-17 02:21 UTC",
+ "run_date": "2026-12-18",
+ "generated": "2026-12-18 01:30 UTC",
  "scanned": 1200,
- "bench_return_60d": -10.98,
+ "bench_return_60d": -9.99,
  "candidates": [
   {
    "ticker": "PTC",
@@ -10,21 +10,21 @@
    "also": [
     "Volatility coil"
    ],
-   "price": 196.3,
-   "score": 0.716,
+   "price": 196.49,
+   "score": 0.693,
    "business": "PTC Inc., Technology, large cap at $21.4B",
    "reasons": [
-    "Sitting 0.3% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 61, so it is not yet stretched",
+    "Sitting 0.2% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 63, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 196.67,
-   "stop": 195.86,
+   "entry": 196.98,
+   "stop": 195.87,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 0.81,
-   "risk_pct": 0.41,
-   "target_2r": 198.29,
-   "target_3r": 199.1,
+   "risk_per_share": 1.11,
+   "risk_pct": 0.56,
+   "target_2r": 199.2,
+   "target_3r": 200.31,
    "fund_grade": "Mixed",
    "fund_notes": [
     "Net margin 38% \u2014 solidly profitable",
@@ -35,54 +35,26 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:PTC"
   },
   {
-   "ticker": "SGRY",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 25.68,
-   "score": 0.708,
-   "business": "Surgery Partners, Inc., Healthcare, mid cap at $3.4B",
-   "reasons": [
-    "Daily ranges have contracted to 65% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 5% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 34% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 25.82,
-   "stop": 25.49,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.33,
-   "risk_pct": 1.28,
-   "target_2r": 26.48,
-   "target_3r": 26.81,
-   "fund_grade": "Weak",
-   "fund_notes": [
-    "Net margin -3% \u2014 currently lossmaking",
-    "Revenue -1% \u2014 sales are shrinking",
-    "Debt/equity 1.02 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SGRY"
-  },
-  {
    "ticker": "LIND",
    "setup": "Breakout ready",
    "also": [
     "Volatility coil"
    ],
-   "price": 40.33,
-   "score": 0.697,
+   "price": 40.36,
+   "score": 0.671,
    "business": "Lindblad Expeditions Holdings I, Consumer Cyclical, mid cap at $2.7B",
    "reasons": [
-    "Sitting 0.6% below its 52-week high \u2014 a breakout is within reach",
+    "Sitting 0.5% below its 52-week high \u2014 a breakout is within reach",
     "RSI at 66, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 40.44,
-   "stop": 40.1,
+   "entry": 40.43,
+   "stop": 40.13,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 0.34,
-   "risk_pct": 0.84,
-   "target_2r": 41.12,
-   "target_3r": 41.46,
+   "risk_per_share": 0.3,
+   "risk_pct": 0.74,
+   "target_2r": 41.03,
+   "target_3r": 41.33,
    "fund_grade": "Sound",
    "fund_notes": [
     "Net margin 1% \u2014 thin but positive",
@@ -91,25 +63,53 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:LIND"
   },
   {
+   "ticker": "MRNA",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 220.83,
+   "score": 0.647,
+   "business": "Moderna, Inc., Healthcare, large cap at $97.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 89% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 222.36,
+   "stop": 204.46,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 17.9,
+   "risk_pct": 8.05,
+   "target_2r": 258.16,
+   "target_3r": 276.06,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin -110% \u2014 currently lossmaking",
+    "Revenue growing 29% year over year",
+    "Return on equity -35% \u2014 destroying capital",
+    "Debt/equity 0.62 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:MRNA"
+  },
+  {
    "ticker": "RXO",
    "setup": "Pullback to 20-day",
    "also": [],
-   "price": 28.83,
-   "score": 0.652,
-   "business": "RXO, Inc., Industrials, mid cap at $4.8B",
+   "price": 28.98,
+   "score": 0.645,
+   "business": "RXO, Inc., Industrials, mid cap at $4.9B",
    "reasons": [
     "Trading 25% above its 200-day average, so the long-term trend is up",
-    "Now 0.5% above its 50-day average \u2014 closer to support than to a chase",
-    "RSI at 50 \u2014 cooled off without breaking down",
-    "Outperforming SPY by 57.2% over 60 days"
+    "Now 1.0% above its 50-day average \u2014 closer to support than to a chase",
+    "RSI at 53 \u2014 cooled off without breaking down",
+    "Outperforming SPY by 56.4% over 60 days"
    ],
-   "entry": 29.43,
-   "stop": 28.7,
+   "entry": 29.12,
+   "stop": 28.46,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 0.73,
-   "risk_pct": 2.48,
-   "target_2r": 30.89,
-   "target_3r": 31.62,
+   "risk_per_share": 0.66,
+   "risk_pct": 2.27,
+   "target_2r": 30.44,
+   "target_3r": 31.1,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin -1% \u2014 currently lossmaking",
@@ -120,32 +120,58 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RXO"
   },
   {
-   "ticker": "SLN",
-   "setup": "Volatility coil",
+   "ticker": "EPAM",
+   "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 19.92,
-   "score": 0.634,
-   "business": "Silence Therapeutics Plc - Amer, Healthcare, small cap at $1.3B",
+   "price": 146.25,
+   "score": 0.641,
+   "business": "EPAM Systems, Inc., Technology, mid cap at $7.6B",
    "reasons": [
-    "Daily ranges have contracted to 79% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 0% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 24% of its 50-day average, typical of a supply pause"
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 23% above the 200-day, so the larger trend is intact",
+    "RSI at 38 \u2014 the pullback has done real work"
    ],
-   "entry": 19.95,
-   "stop": 19.84,
+   "entry": 147.52,
+   "stop": 142.19,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 0.11,
-   "risk_pct": 0.55,
-   "target_2r": 20.17,
-   "target_3r": 20.28,
-   "fund_grade": "Weak",
+   "risk_per_share": 5.33,
+   "risk_pct": 3.61,
+   "target_2r": 158.18,
+   "target_3r": 163.51,
+   "fund_grade": "Mixed",
    "fund_notes": [
-    "Net margin 0% \u2014 currently lossmaking",
-    "Return on equity -36% \u2014 destroying capital",
-    "Debt/equity 0.04 \u2014 conservative balance sheet"
+    "Net margin 8% \u2014 thin but positive",
+    "Revenue up 2% \u2014 modest growth",
+    "Debt/equity 4.07 \u2014 heavily leveraged"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SLN"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:EPAM"
+  },
+  {
+   "ticker": "ASH",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 71.35,
+   "score": 0.632,
+   "business": "Ashland Inc., Basic Materials, mid cap at $3.3B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 10% above the 200-day, so the larger trend is intact",
+    "RSI at 46 \u2014 the pullback has done real work"
+   ],
+   "entry": 71.94,
+   "stop": 70.85,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 1.09,
+   "risk_pct": 1.52,
+   "target_2r": 74.12,
+   "target_3r": 75.21,
+   "fund_grade": "Limited data",
+   "fund_notes": [
+    "Net margin 0% \u2014 thin but positive",
+    "Revenue up 4% \u2014 modest growth",
+    "Debt/equity 0.80 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ASH"
   },
   {
    "ticker": "PCOR",
@@ -153,22 +179,22 @@
    "also": [
     "Pullback to 20-day"
    ],
-   "price": 73.42,
-   "score": 0.628,
-   "business": "Procore Technologies, Inc., Technology, large cap at $10.9B",
+   "price": 72.62,
+   "score": 0.629,
+   "business": "Procore Technologies, Inc., Technology, large cap at $11.0B",
    "reasons": [
-    "Daily ranges have contracted to 75% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 10% of its 52-week high while quieting down",
+    "Daily ranges have contracted to 77% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 11% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 79% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 84% of its 50-day average, typical of a supply pause"
    ],
-   "entry": 75.0,
-   "stop": 72.47,
+   "entry": 73.34,
+   "stop": 70.93,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 2.53,
-   "risk_pct": 3.37,
-   "target_2r": 80.06,
-   "target_3r": 82.59,
+   "risk_per_share": 2.41,
+   "risk_pct": 3.29,
+   "target_2r": 78.16,
+   "target_3r": 80.57,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin -2% \u2014 currently lossmaking",
@@ -179,118 +205,89 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:PCOR"
   },
   {
-   "ticker": "BILL",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 61.71,
-   "score": 0.626,
-   "business": "BILL Holdings, Inc., Technology, mid cap at $5.3B",
-   "reasons": [
-    "Daily ranges have contracted to 18% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 7% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 62% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 61.86,
-   "stop": 61.47,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.39,
-   "risk_pct": 0.63,
-   "target_2r": 62.64,
-   "target_3r": 63.03,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 3% \u2014 thin but positive",
-    "Revenue growing 12% year over year",
-    "Debt/equity 0.57 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BILL"
-  },
-  {
-   "ticker": "ASH",
+   "ticker": "TW",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 71.65,
-   "score": 0.624,
-   "business": "Ashland Inc., Basic Materials, mid cap at $3.3B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 11% above the 200-day, so the larger trend is intact",
-    "RSI at 47 \u2014 the pullback has done real work"
-   ],
-   "entry": 71.9,
-   "stop": 71.2,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.7,
-   "risk_pct": 0.97,
-   "target_2r": 73.3,
-   "target_3r": 74.0,
-   "fund_grade": "Limited data",
-   "fund_notes": [
-    "Net margin 0% \u2014 thin but positive",
-    "Revenue up 4% \u2014 modest growth",
-    "Debt/equity 0.80 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ASH"
-  },
-  {
-   "ticker": "EPAM",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 147.91,
-   "score": 0.616,
-   "business": "EPAM Systems, Inc., Technology, mid cap at $7.5B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 25% above the 200-day, so the larger trend is intact",
-    "RSI at 40 \u2014 the pullback has done real work"
-   ],
-   "entry": 153.5,
-   "stop": 146.28,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 7.22,
-   "risk_pct": 4.7,
-   "target_2r": 167.94,
-   "target_3r": 175.16,
-   "fund_grade": "Mixed",
-   "fund_notes": [
-    "Net margin 8% \u2014 thin but positive",
-    "Revenue up 2% \u2014 modest growth",
-    "Debt/equity 4.07 \u2014 heavily leveraged"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:EPAM"
-  },
-  {
-   "ticker": "PVH",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 89.86,
-   "score": 0.61,
-   "business": "PVH Corp., Consumer Cyclical, mid cap at $3.9B",
+   "price": 122.99,
+   "score": 0.609,
+   "business": "Tradeweb Markets Inc., Financial Services, large cap at $26.2B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 10% above the 200-day, so the larger trend is intact",
+    "RSI at 39 \u2014 the pullback has done real work"
+   ],
+   "entry": 124.71,
+   "stop": 121.35,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 3.36,
+   "risk_pct": 2.69,
+   "target_2r": 131.43,
+   "target_3r": 134.79,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 40% \u2014 solidly profitable",
+    "Revenue growing 15% year over year",
+    "Debt/equity 2.04 \u2014 heavily leveraged"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:TW"
+  },
+  {
+   "ticker": "RCL",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 306.17,
+   "score": 0.601,
+   "business": "Royal Caribbean Cruises Ltd., Consumer Cyclical, large cap at $82.1B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 7% above the 200-day, so the larger trend is intact",
     "RSI at 43 \u2014 the pullback has done real work"
    ],
-   "entry": 94.7,
-   "stop": 88.27,
+   "entry": 310.41,
+   "stop": 302.37,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 6.43,
-   "risk_pct": 6.79,
-   "target_2r": 107.56,
-   "target_3r": 113.99,
+   "risk_per_share": 8.04,
+   "risk_pct": 2.59,
+   "target_2r": 326.49,
+   "target_3r": 334.53,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 24% \u2014 solidly profitable",
+    "Revenue up 9% \u2014 modest growth",
+    "Return on equity 41%",
+    "Debt/equity 1.94 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RCL"
+  },
+  {
+   "ticker": "SLN",
+   "setup": "Breakout ready",
+   "also": [],
+   "price": 19.9,
+   "score": 0.599,
+   "business": "Silence Therapeutics Plc - Amer, Healthcare, small cap at $1.3B",
+   "reasons": [
+    "Sitting 0.6% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 71, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 19.9,
+   "stop": 19.84,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 0.06,
+   "risk_pct": 0.3,
+   "target_2r": 20.02,
+   "target_3r": 20.08,
    "fund_grade": "Weak",
    "fund_notes": [
-    "Net margin -1% \u2014 currently lossmaking",
-    "Revenue -1% \u2014 sales are shrinking",
-    "Return on equity -2% \u2014 destroying capital",
-    "Debt/equity 0.86 \u2014 moderate leverage"
+    "Net margin 0% \u2014 currently lossmaking",
+    "Return on equity -36% \u2014 destroying capital",
+    "Debt/equity 0.04 \u2014 conservative balance sheet"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:PVH"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SLN"
   }
  ],
  "past_runs": [
-  "2026-09-25",
   "2026-09-26",
   "2026-09-29",
   "2026-09-30",
@@ -349,6 +346,7 @@
   "2026-12-12",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ]
 }
