@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-22",
- "generated": "2026-12-22 03:19 UTC",
+ "run_date": "2026-12-23",
+ "generated": "2026-12-23 02:16 UTC",
  "scanned": 1200,
  "bench_return_60d": -4.86,
  "candidates": [
@@ -10,7 +10,7 @@
    "also": [],
    "price": 19.49,
    "score": 0.616,
-   "business": "American Eagle Outfitters, Inc., Consumer Cyclical, mid cap at $3.3B",
+   "business": "American Eagle Outfitters, Inc., Consumer Cyclical, mid cap at $3.2B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 10% above the 200-day, so the larger trend is intact",
@@ -65,7 +65,7 @@
    "also": [],
    "price": 87.85,
    "score": 0.6,
-   "business": "Global Payments Inc., Industrials, large cap at $23.2B",
+   "business": "Global Payments Inc., Industrials, large cap at $23.5B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 10% above the 200-day, so the larger trend is intact",
@@ -92,7 +92,7 @@
    "also": [],
    "price": 1314.47,
    "score": 0.599,
-   "business": "Eli Lilly and Company, Healthcare, mega cap at $1170.9B",
+   "business": "Eli Lilly and Company, Healthcare, mega cap at $1177.3B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 14% above the 200-day, so the larger trend is intact",
@@ -120,7 +120,7 @@
    "also": [],
    "price": 55.42,
    "score": 0.595,
-   "business": "PayPal Holdings, Inc., Financial Services, large cap at $46.0B",
+   "business": "PayPal Holdings, Inc., Financial Services, large cap at $46.2B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 8% above the 200-day, so the larger trend is intact",
@@ -148,7 +148,7 @@
    "also": [],
    "price": 79.3,
    "score": 0.595,
-   "business": "Skyworks Solutions, Inc., Technology, large cap at $18.6B",
+   "business": "Skyworks Solutions, Inc., Technology, large cap at $18.5B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 11% above the 200-day, so the larger trend is intact",
@@ -175,7 +175,7 @@
    "also": [],
    "price": 144.07,
    "score": 0.594,
-   "business": "Crocs, Inc., Consumer Cyclical, mid cap at $6.6B",
+   "business": "Crocs, Inc., Consumer Cyclical, mid cap at $6.5B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 18% above the 200-day, so the larger trend is intact",
@@ -203,7 +203,7 @@
    "also": [],
    "price": 79.6,
    "score": 0.59,
-   "business": "DocuSign, Inc., Technology, large cap at $14.7B",
+   "business": "DocuSign, Inc., Technology, large cap at $14.9B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 33% above the 200-day, so the larger trend is intact",
@@ -231,7 +231,7 @@
    "also": [],
    "price": 524.14,
    "score": 0.587,
-   "business": "Vertex Pharmaceuticals Incorpor, Healthcare, large cap at $132.9B",
+   "business": "Vertex Pharmaceuticals Incorpor, Healthcare, large cap at $131.2B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
     "Still 7% above the 200-day, so the larger trend is intact",
@@ -283,7 +283,6 @@
   }
  ],
  "past_runs": [
-  "2026-09-30",
   "2026-10-01",
   "2026-10-02",
   "2026-10-03",
@@ -342,6 +341,7 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ]
 }
