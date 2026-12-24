@@ -1,193 +1,112 @@
 {
- "run_date": "2026-12-23",
- "generated": "2026-12-23 02:16 UTC",
+ "run_date": "2026-12-24",
+ "generated": "2026-12-24 02:35 UTC",
  "scanned": 1200,
- "bench_return_60d": -4.86,
+ "bench_return_60d": -3.58,
  "candidates": [
   {
-   "ticker": "AEO",
+   "ticker": "WING",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 19.49,
-   "score": 0.616,
-   "business": "American Eagle Outfitters, Inc., Consumer Cyclical, mid cap at $3.2B",
+   "price": 150.68,
+   "score": 0.672,
+   "business": "Wingstop Inc., Consumer Cyclical, mid cap at $4.4B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 10% above the 200-day, so the larger trend is intact",
-    "RSI at 44 \u2014 the pullback has done real work"
+    "Still 4% above the 200-day, so the larger trend is intact",
+    "RSI at 48 \u2014 the pullback has done real work"
    ],
-   "entry": 20.3,
-   "stop": 18.35,
+   "entry": 159.12,
+   "stop": 146.54,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 1.95,
-   "risk_pct": 9.61,
-   "target_2r": 24.2,
-   "target_3r": 26.15,
+   "risk_per_share": 12.58,
+   "risk_pct": 7.91,
+   "target_2r": 184.28,
+   "target_3r": 196.86,
    "fund_grade": "Sound",
    "fund_notes": [
-    "Net margin 6% \u2014 thin but positive",
-    "Revenue up 5% \u2014 modest growth",
-    "Return on equity 18%",
-    "Debt/equity 1.06 \u2014 moderate leverage"
+    "Net margin 16% \u2014 solidly profitable",
+    "Revenue up 5% \u2014 modest growth"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:AEO"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:WING"
   },
   {
-   "ticker": "ASH",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 71.97,
-   "score": 0.613,
-   "business": "Ashland Inc., Basic Materials, mid cap at $3.3B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 11% above the 200-day, so the larger trend is intact",
-    "RSI at 50 \u2014 the pullback has done real work"
+   "ticker": "BOX",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day"
    ],
-   "entry": 72.09,
-   "stop": 70.87,
+   "price": 45.91,
+   "score": 0.663,
+   "business": "Box, Inc., Technology, mid cap at $6.4B",
+   "reasons": [
+    "Daily ranges have contracted to 68% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 8% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
+   ],
+   "entry": 46.38,
+   "stop": 43.84,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 1.22,
-   "risk_pct": 1.69,
-   "target_2r": 74.53,
-   "target_3r": 75.75,
-   "fund_grade": "Limited data",
-   "fund_notes": [
-    "Net margin 0% \u2014 thin but positive",
-    "Revenue up 4% \u2014 modest growth",
-    "Debt/equity 0.80 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ASH"
-  },
-  {
-   "ticker": "GPN",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 87.85,
-   "score": 0.6,
-   "business": "Global Payments Inc., Industrials, large cap at $23.5B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 10% above the 200-day, so the larger trend is intact",
-    "RSI at 46 \u2014 the pullback has done real work"
-   ],
-   "entry": 89.12,
-   "stop": 83.46,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 5.66,
-   "risk_pct": 6.35,
-   "target_2r": 100.44,
-   "target_3r": 106.1,
+   "risk_per_share": 2.54,
+   "risk_pct": 5.48,
+   "target_2r": 51.46,
+   "target_3r": 54.0,
    "fund_grade": "Mixed",
    "fund_notes": [
-    "Net margin -11% \u2014 currently lossmaking",
-    "Revenue growing 64% year over year",
-    "Debt/equity 0.99 \u2014 moderate leverage"
+    "Net margin 12% \u2014 solidly profitable",
+    "Revenue growing 11% year over year",
+    "Return on equity 75%",
+    "Debt/equity 3.66 \u2014 heavily leveraged"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GPN"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BOX"
   },
   {
-   "ticker": "LLY",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 1314.47,
-   "score": 0.599,
-   "business": "Eli Lilly and Company, Healthcare, mega cap at $1177.3B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 14% above the 200-day, so the larger trend is intact",
-    "RSI at 38 \u2014 the pullback has done real work"
+   "ticker": "LIND",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
    ],
-   "entry": 1321.18,
-   "stop": 1277.2,
+   "price": 40.38,
+   "score": 0.662,
+   "business": "Lindblad Expeditions Holdings I, Consumer Cyclical, mid cap at $2.7B",
+   "reasons": [
+    "Sitting 0.4% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 66, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 40.45,
+   "stop": 40.29,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 43.98,
-   "risk_pct": 3.33,
-   "target_2r": 1409.14,
-   "target_3r": 1453.12,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 32% \u2014 solidly profitable",
-    "Revenue growing 39% year over year",
-    "Return on equity 86%",
-    "Debt/equity 1.23 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:LLY"
-  },
-  {
-   "ticker": "PYPL",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 55.42,
-   "score": 0.595,
-   "business": "PayPal Holdings, Inc., Financial Services, large cap at $46.2B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 8% above the 200-day, so the larger trend is intact",
-    "RSI at 47 \u2014 the pullback has done real work"
-   ],
-   "entry": 55.61,
-   "stop": 52.3,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 3.31,
-   "risk_pct": 5.95,
-   "target_2r": 62.23,
-   "target_3r": 65.54,
+   "risk_per_share": 0.16,
+   "risk_pct": 0.4,
+   "target_2r": 40.77,
+   "target_3r": 40.93,
    "fund_grade": "Sound",
    "fund_notes": [
-    "Net margin 14% \u2014 solidly profitable",
-    "Revenue up 2% \u2014 modest growth",
-    "Return on equity 24%",
-    "Debt/equity 0.73 \u2014 moderate leverage"
+    "Net margin 1% \u2014 thin but positive",
+    "Revenue growing 12% year over year"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:PYPL"
-  },
-  {
-   "ticker": "SWKS",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 79.3,
-   "score": 0.595,
-   "business": "Skyworks Solutions, Inc., Technology, large cap at $18.5B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 11% above the 200-day, so the larger trend is intact",
-    "RSI at 49 \u2014 the pullback has done real work"
-   ],
-   "entry": 80.58,
-   "stop": 73.11,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 7.47,
-   "risk_pct": 9.27,
-   "target_2r": 95.52,
-   "target_3r": 102.99,
-   "fund_grade": "Mixed",
-   "fund_notes": [
-    "Net margin 4% \u2014 thin but positive",
-    "Revenue -5% \u2014 sales are shrinking",
-    "Debt/equity 0.46 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SWKS"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:LIND"
   },
   {
    "ticker": "CROX",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 144.07,
-   "score": 0.594,
+   "price": 142.53,
+   "score": 0.661,
    "business": "Crocs, Inc., Consumer Cyclical, mid cap at $6.5B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 18% above the 200-day, so the larger trend is intact",
-    "RSI at 39 \u2014 the pullback has done real work"
+    "Still 17% above the 200-day, so the larger trend is intact",
+    "RSI at 37 \u2014 the pullback has done real work"
    ],
-   "entry": 145.52,
-   "stop": 139.3,
+   "entry": 145.41,
+   "stop": 139.36,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 6.22,
-   "risk_pct": 4.27,
-   "target_2r": 157.96,
-   "target_3r": 164.18,
+   "risk_per_share": 6.05,
+   "risk_pct": 4.16,
+   "target_2r": 157.51,
+   "target_3r": 163.56,
    "fund_grade": "Sound",
    "fund_notes": [
     "Net margin 16% \u2014 solidly profitable",
@@ -198,24 +117,57 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:CROX"
   },
   {
-   "ticker": "DOCU",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 79.6,
-   "score": 0.59,
-   "business": "DocuSign, Inc., Technology, large cap at $14.9B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 33% above the 200-day, so the larger trend is intact",
-    "RSI at 48 \u2014 the pullback has done real work"
+   "ticker": "PCOR",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day"
    ],
-   "entry": 82.23,
-   "stop": 76.58,
+   "price": 75.37,
+   "score": 0.639,
+   "business": "Procore Technologies, Inc., Technology, large cap at $11.0B",
+   "reasons": [
+    "Daily ranges have contracted to 79% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 7% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 79% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 75.53,
+   "stop": 70.84,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 5.65,
-   "risk_pct": 6.87,
-   "target_2r": 93.53,
-   "target_3r": 99.18,
+   "risk_per_share": 4.69,
+   "risk_pct": 6.21,
+   "target_2r": 84.91,
+   "target_3r": 89.6,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin -2% \u2014 currently lossmaking",
+    "Revenue growing 19% year over year",
+    "Return on equity -3% \u2014 destroying capital",
+    "Debt/equity 0.92 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:PCOR"
+  },
+  {
+   "ticker": "DOCU",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day"
+   ],
+   "price": 80.69,
+   "score": 0.629,
+   "business": "DocuSign, Inc., Technology, large cap at $14.7B",
+   "reasons": [
+    "Daily ranges have contracted to 67% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 9% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
+   ],
+   "entry": 81.21,
+   "stop": 76.63,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 4.58,
+   "risk_pct": 5.64,
+   "target_2r": 90.37,
+   "target_3r": 94.95,
    "fund_grade": "Strong",
    "fund_notes": [
     "Net margin 10% \u2014 solidly profitable",
@@ -226,64 +178,117 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:DOCU"
   },
   {
-   "ticker": "VRTX",
+   "ticker": "PVH",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 524.14,
-   "score": 0.587,
-   "business": "Vertex Pharmaceuticals Incorpor, Healthcare, large cap at $131.2B",
+   "price": 89.01,
+   "score": 0.629,
+   "business": "PVH Corp., Consumer Cyclical, mid cap at $3.9B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 7% above the 200-day, so the larger trend is intact",
-    "RSI at 47 \u2014 the pullback has done real work"
+    "Still 8% above the 200-day, so the larger trend is intact",
+    "RSI at 44 \u2014 the pullback has done real work"
    ],
-   "entry": 530.94,
-   "stop": 509.1,
+   "entry": 89.47,
+   "stop": 86.02,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 21.84,
-   "risk_pct": 4.11,
-   "target_2r": 574.62,
-   "target_3r": 596.46,
-   "fund_grade": "Strong",
+   "risk_per_share": 3.45,
+   "risk_pct": 3.86,
+   "target_2r": 96.37,
+   "target_3r": 99.82,
+   "fund_grade": "Weak",
    "fund_notes": [
-    "Net margin 31% \u2014 solidly profitable",
-    "Revenue growing 12% year over year",
-    "Return on equity 21%",
-    "Debt/equity 0.31 \u2014 conservative balance sheet"
+    "Net margin -1% \u2014 currently lossmaking",
+    "Revenue -1% \u2014 sales are shrinking",
+    "Return on equity -2% \u2014 destroying capital",
+    "Debt/equity 0.86 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:VRTX"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:PVH"
   },
   {
-   "ticker": "LIND",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 40.44,
-   "score": 0.586,
-   "business": "Lindblad Expeditions Holdings I, Consumer Cyclical, mid cap at $2.7B",
+   "ticker": "RRC",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 47.59,
+   "score": 0.626,
+   "business": "Range Resources Corporation, Energy, large cap at $11.1B",
    "reasons": [
-    "Sitting 0.3% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 66, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 12% above the 200-day, so the larger trend is intact",
+    "RSI at 48 \u2014 the pullback has done real work"
    ],
-   "entry": 40.47,
-   "stop": 40.29,
+   "entry": 47.95,
+   "stop": 44.91,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 3.04,
+   "risk_pct": 6.34,
+   "target_2r": 54.03,
+   "target_3r": 57.07,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 26% \u2014 solidly profitable",
+    "Revenue growing 20% year over year",
+    "Return on equity 20%",
+    "Debt/equity 0.19 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RRC"
+  },
+  {
+   "ticker": "FBIN",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 44.89,
+   "score": 0.624,
+   "business": "Fortune Brands Innovations, Inc, Industrials, mid cap at $5.4B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 4% above the 200-day, so the larger trend is intact",
+    "RSI at 42 \u2014 the pullback has done real work"
+   ],
+   "entry": 45.61,
+   "stop": 43.58,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 0.18,
-   "risk_pct": 0.44,
-   "target_2r": 40.83,
-   "target_3r": 41.01,
+   "risk_per_share": 2.03,
+   "risk_pct": 4.45,
+   "target_2r": 49.67,
+   "target_3r": 51.7,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 3% \u2014 thin but positive",
+    "Revenue -3% \u2014 sales are shrinking",
+    "Debt/equity 1.12 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:FBIN"
+  },
+  {
+   "ticker": "MHK",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 135.3,
+   "score": 0.622,
+   "business": "Mohawk Industries, Inc., Consumer Cyclical, mid cap at $7.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 13% above the 200-day, so the larger trend is intact",
+    "RSI at 42 \u2014 the pullback has done real work"
+   ],
+   "entry": 135.82,
+   "stop": 128.18,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 7.64,
+   "risk_pct": 5.63,
+   "target_2r": 151.1,
+   "target_3r": 158.74,
    "fund_grade": "Sound",
    "fund_notes": [
-    "Net margin 1% \u2014 thin but positive",
-    "Revenue growing 12% year over year"
+    "Net margin 5% \u2014 thin but positive",
+    "Revenue up 1% \u2014 modest growth",
+    "Debt/equity 0.27 \u2014 conservative balance sheet"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:LIND"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:MHK"
   }
  ],
  "past_runs": [
-  "2026-10-01",
   "2026-10-02",
   "2026-10-03",
   "2026-10-06",
@@ -342,6 +347,7 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ]
 }
