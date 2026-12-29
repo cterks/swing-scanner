@@ -1,28 +1,56 @@
 {
- "run_date": "2026-12-26",
- "generated": "2026-12-26 02:18 UTC",
+ "run_date": "2026-12-29",
+ "generated": "2026-12-29 04:13 UTC",
  "scanned": 1200,
- "bench_return_60d": -2.62,
+ "bench_return_60d": -3.01,
  "candidates": [
+  {
+   "ticker": "LIND",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
+   ],
+   "price": 40.38,
+   "score": 0.65,
+   "business": "Lindblad Expeditions Holdings I, Consumer Cyclical, mid cap at $2.7B",
+   "reasons": [
+    "Sitting 0.4% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 66, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 40.44,
+   "stop": 40.28,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 0.16,
+   "risk_pct": 0.4,
+   "target_2r": 40.76,
+   "target_3r": 40.92,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 1% \u2014 thin but positive",
+    "Revenue growing 12% year over year"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:LIND"
+  },
   {
    "ticker": "BRZE",
    "setup": "Breakout ready",
    "also": [],
-   "price": 46.69,
-   "score": 0.674,
+   "price": 46.65,
+   "score": 0.65,
    "business": "Braze, Inc., Technology, mid cap at $5.4B",
    "reasons": [
-    "Sitting 0.1% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 70, so it is not yet stretched",
+    "Sitting 0.2% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 69, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 46.74,
-   "stop": 46.41,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 0.33,
-   "risk_pct": 0.71,
-   "target_2r": 47.4,
-   "target_3r": 47.73,
+   "entry": 46.71,
+   "stop": 46.47,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 0.24,
+   "risk_pct": 0.51,
+   "target_2r": 47.19,
+   "target_3r": 47.43,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin -12% \u2014 currently lossmaking",
@@ -33,200 +61,26 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:BRZE"
   },
   {
-   "ticker": "LIND",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 40.37,
-   "score": 0.654,
-   "business": "Lindblad Expeditions Holdings I, Consumer Cyclical, mid cap at $2.7B",
-   "reasons": [
-    "Sitting 0.5% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 65, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
-   ],
-   "entry": 40.41,
-   "stop": 40.28,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 0.13,
-   "risk_pct": 0.32,
-   "target_2r": 40.67,
-   "target_3r": 40.8,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 1% \u2014 thin but positive",
-    "Revenue growing 12% year over year"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:LIND"
-  },
-  {
-   "ticker": "SWK",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 102.17,
-   "score": 0.646,
-   "business": "Stanley Black & Decker, Inc., Industrials, large cap at $15.2B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 15% above the 200-day, so the larger trend is intact",
-    "RSI at 48 \u2014 the pullback has done real work"
-   ],
-   "entry": 102.97,
-   "stop": 96.78,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 6.19,
-   "risk_pct": 6.01,
-   "target_2r": 115.35,
-   "target_3r": 121.54,
-   "fund_grade": "Mixed",
-   "fund_notes": [
-    "Net margin 6% \u2014 thin but positive",
-    "Revenue -1% \u2014 sales are shrinking",
-    "Debt/equity 0.58 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:SWK"
-  },
-  {
-   "ticker": "POOL",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 200.71,
-   "score": 0.641,
-   "business": "Pool Corporation, Industrials, mid cap at $7.2B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 3% above the 200-day, so the larger trend is intact",
-    "RSI at 42 \u2014 the pullback has done real work"
-   ],
-   "entry": 201.42,
-   "stop": 194.79,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 6.63,
-   "risk_pct": 3.29,
-   "target_2r": 214.68,
-   "target_3r": 221.31,
-   "fund_grade": "Sound",
-   "fund_notes": [
-    "Net margin 7% \u2014 thin but positive",
-    "Revenue up 4% \u2014 modest growth",
-    "Return on equity 30%",
-    "Debt/equity 1.24 \u2014 moderate leverage"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:POOL"
-  },
-  {
-   "ticker": "BOX",
-   "setup": "Volatility coil",
-   "also": [
-    "Pullback to 20-day"
-   ],
-   "price": 46.01,
-   "score": 0.632,
-   "business": "Box, Inc., Technology, mid cap at $6.4B",
-   "reasons": [
-    "Daily ranges have contracted to 62% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 8% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 77% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 46.8,
-   "stop": 43.99,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 2.81,
-   "risk_pct": 6.0,
-   "target_2r": 52.42,
-   "target_3r": 55.23,
-   "fund_grade": "Mixed",
-   "fund_notes": [
-    "Net margin 12% \u2014 solidly profitable",
-    "Revenue growing 11% year over year",
-    "Return on equity 75%",
-    "Debt/equity 3.66 \u2014 heavily leveraged"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BOX"
-  },
-  {
-   "ticker": "DOCU",
-   "setup": "Volatility coil",
-   "also": [
-    "Pullback to 20-day"
-   ],
-   "price": 80.84,
-   "score": 0.63,
-   "business": "DocuSign, Inc., Technology, large cap at $15.0B",
-   "reasons": [
-    "Daily ranges have contracted to 57% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 9% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined"
-   ],
-   "entry": 81.65,
-   "stop": 76.95,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 4.7,
-   "risk_pct": 5.76,
-   "target_2r": 91.05,
-   "target_3r": 95.75,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 10% \u2014 solidly profitable",
-    "Revenue up 10% \u2014 modest growth",
-    "Return on equity 20%",
-    "Debt/equity 0.12 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:DOCU"
-  },
-  {
-   "ticker": "FIGS",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 23.05,
-   "score": 0.63,
-   "business": "FIGS, Inc., Consumer Cyclical, mid cap at $3.8B",
-   "reasons": [
-    "Sitting 1.5% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 60, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
-   ],
-   "entry": 23.28,
-   "stop": 21.45,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 1.83,
-   "risk_pct": 7.86,
-   "target_2r": 26.94,
-   "target_3r": 28.77,
-   "fund_grade": "Strong",
-   "fund_notes": [
-    "Net margin 10% \u2014 thin but positive",
-    "Revenue growing 26% year over year",
-    "Return on equity 17%",
-    "Debt/equity 0.15 \u2014 conservative balance sheet"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:FIGS"
-  },
-  {
    "ticker": "RYTM",
    "setup": "Breakout ready",
    "also": [
     "Volatility coil"
    ],
-   "price": 127.55,
-   "score": 0.624,
+   "price": 127.8,
+   "score": 0.643,
    "business": "Rhythm Pharmaceuticals, Inc., Healthcare, mid cap at $8.9B",
    "reasons": [
-    "Sitting 0.4% below its 52-week high \u2014 a breakout is within reach",
+    "Sitting 0.2% below its 52-week high \u2014 a breakout is within reach",
     "RSI at 67, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 128.29,
-   "stop": 124.36,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 3.93,
-   "risk_pct": 3.06,
-   "target_2r": 136.15,
-   "target_3r": 140.08,
+   "entry": 128.18,
+   "stop": 126.36,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 1.82,
+   "risk_pct": 1.42,
+   "target_2r": 131.82,
+   "target_3r": 133.64,
    "fund_grade": "Weak",
    "fund_notes": [
     "Net margin -69% \u2014 currently lossmaking",
@@ -237,63 +91,209 @@
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:RYTM"
   },
   {
-   "ticker": "PPG",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 116.98,
-   "score": 0.618,
-   "business": "PPG Industries, Inc., Basic Materials, large cap at $25.8B",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 5% above the 200-day, so the larger trend is intact",
-    "RSI at 46 \u2014 the pullback has done real work"
+   "ticker": "FTV",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day"
    ],
-   "entry": 117.62,
-   "stop": 111.34,
+   "price": 65.04,
+   "score": 0.64,
+   "business": "Fortive Corporation, Technology, large cap at $19.4B",
+   "reasons": [
+    "Daily ranges have contracted to 46% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 5% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 42% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 65.33,
+   "stop": 62.78,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 6.28,
-   "risk_pct": 5.34,
-   "target_2r": 130.18,
-   "target_3r": 136.46,
+   "risk_per_share": 2.55,
+   "risk_pct": 3.9,
+   "target_2r": 70.43,
+   "target_3r": 72.98,
    "fund_grade": "Sound",
    "fund_notes": [
-    "Net margin 9% \u2014 thin but positive",
-    "Revenue up 7% \u2014 modest growth",
-    "Return on equity 19%",
-    "Debt/equity 0.87 \u2014 moderate leverage"
+    "Net margin 15% \u2014 solidly profitable",
+    "Revenue up 8% \u2014 modest growth",
+    "Debt/equity 0.60 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:PPG"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:FTV"
   },
   {
-   "ticker": "RPRX",
+   "ticker": "SWK",
    "setup": "Trend reset at 50-day",
    "also": [],
-   "price": 67.37,
-   "score": 0.616,
-   "business": "Royalty Pharma plc, Healthcare, large cap at $38.7B",
+   "price": 102.49,
+   "score": 0.638,
+   "business": "Stanley Black & Decker, Inc., Industrials, large cap at $15.2B",
    "reasons": [
     "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 17% above the 200-day, so the larger trend is intact",
-    "RSI at 45 \u2014 the pullback has done real work"
+    "Still 15% above the 200-day, so the larger trend is intact",
+    "RSI at 48 \u2014 the pullback has done real work"
    ],
-   "entry": 67.59,
-   "stop": 65.63,
+   "entry": 102.94,
+   "stop": 96.95,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 5.99,
+   "risk_pct": 5.82,
+   "target_2r": 114.92,
+   "target_3r": 120.91,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 6% \u2014 thin but positive",
+    "Revenue -1% \u2014 sales are shrinking",
+    "Debt/equity 0.58 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:SWK"
+  },
+  {
+   "ticker": "DOCU",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 80.26,
+   "score": 0.626,
+   "business": "DocuSign, Inc., Technology, large cap at $14.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 32% above the 200-day, so the larger trend is intact",
+    "RSI at 50 \u2014 the pullback has done real work"
+   ],
+   "entry": 80.96,
+   "stop": 77.03,
    "stop_basis": "10-day swing low",
-   "risk_per_share": 1.96,
-   "risk_pct": 2.9,
-   "target_2r": 71.51,
-   "target_3r": 73.47,
+   "risk_per_share": 3.93,
+   "risk_pct": 4.85,
+   "target_2r": 88.82,
+   "target_3r": 92.75,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 10% \u2014 solidly profitable",
+    "Revenue up 10% \u2014 modest growth",
+    "Return on equity 20%",
+    "Debt/equity 0.12 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:DOCU"
+  },
+  {
+   "ticker": "ALLE",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 182.16,
+   "score": 0.626,
+   "business": "Allegion plc, Industrials, large cap at $15.4B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 18% above the 200-day, so the larger trend is intact",
+    "RSI at 47 \u2014 the pullback has done real work"
+   ],
+   "entry": 183.41,
+   "stop": 176.73,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 6.68,
+   "risk_pct": 3.64,
+   "target_2r": 196.77,
+   "target_3r": 203.45,
    "fund_grade": "Sound",
    "fund_notes": [
-    "Net margin 26% \u2014 solidly profitable",
-    "Revenue growing 13% year over year",
-    "Debt/equity 0.88 \u2014 moderate leverage"
+    "Net margin 16% \u2014 solidly profitable",
+    "Revenue up 10% \u2014 modest growth",
+    "Return on equity 34%",
+    "Debt/equity 1.02 \u2014 moderate leverage"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:RPRX"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:ALLE"
+  },
+  {
+   "ticker": "BOX",
+   "setup": "Volatility coil",
+   "also": [
+    "Pullback to 20-day",
+    "Trend reset at 50-day"
+   ],
+   "price": 45.08,
+   "score": 0.624,
+   "business": "Box, Inc., Technology, mid cap at $6.2B",
+   "reasons": [
+    "Daily ranges have contracted to 59% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 10% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 54% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 46.18,
+   "stop": 43.91,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 2.27,
+   "risk_pct": 4.92,
+   "target_2r": 50.72,
+   "target_3r": 52.99,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 12% \u2014 solidly profitable",
+    "Revenue growing 11% year over year",
+    "Return on equity 75%",
+    "Debt/equity 3.66 \u2014 heavily leveraged"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BOX"
+  },
+  {
+   "ticker": "DEO",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 98.18,
+   "score": 0.62,
+   "business": "Diageo plc, Consumer Defensive, large cap at $54.6B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 13% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 98.66,
+   "stop": 96.19,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 2.47,
+   "risk_pct": 2.5,
+   "target_2r": 103.6,
+   "target_3r": 106.07,
+   "fund_grade": "Mixed",
+   "fund_notes": [
+    "Net margin 9% \u2014 thin but positive",
+    "Revenue -2% \u2014 sales are shrinking",
+    "Debt/equity 1.71 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:DEO"
+  },
+  {
+   "ticker": "RXO",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
+   ],
+   "price": 29.8,
+   "score": 0.617,
+   "business": "RXO, Inc., Industrials, mid cap at $4.9B",
+   "reasons": [
+    "Sitting 0.0% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 62, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 29.93,
+   "stop": 29.08,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 0.85,
+   "risk_pct": 2.84,
+   "target_2r": 31.63,
+   "target_3r": 32.48,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin -1% \u2014 currently lossmaking",
+    "Revenue growing 32% year over year",
+    "Return on equity -6% \u2014 destroying capital",
+    "Debt/equity 0.48 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:RXO"
   }
  ],
  "past_runs": [
-  "2026-10-06",
   "2026-10-07",
   "2026-10-08",
   "2026-10-09",
@@ -352,6 +352,7 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-29"
  ]
 }
