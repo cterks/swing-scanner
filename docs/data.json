@@ -1,33 +1,93 @@
 {
- "run_date": "2026-12-31",
- "generated": "2026-12-31 02:37 UTC",
+ "run_date": "2027-01-01",
+ "generated": "2027-01-01 02:43 UTC",
  "scanned": 1200,
- "bench_return_60d": -5.53,
+ "bench_return_60d": -6.84,
  "candidates": [
+  {
+   "ticker": "SGRY",
+   "setup": "Breakout ready",
+   "also": [
+    "Volatility coil"
+   ],
+   "price": 27.69,
+   "score": 0.701,
+   "business": "Surgery Partners, Inc., Healthcare, mid cap at $3.6B",
+   "reasons": [
+    "Sitting 0.5% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 70, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 27.88,
+   "stop": 27.12,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 0.76,
+   "risk_pct": 2.73,
+   "target_2r": 29.4,
+   "target_3r": 30.16,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin -3% \u2014 currently lossmaking",
+    "Revenue -1% \u2014 sales are shrinking",
+    "Debt/equity 1.02 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SGRY"
+  },
+  {
+   "ticker": "BRZE",
+   "setup": "Breakout ready",
+   "also": [],
+   "price": 46.74,
+   "score": 0.685,
+   "business": "Braze, Inc., Technology, mid cap at $5.4B",
+   "reasons": [
+    "Sitting 0.0% below its 52-week high \u2014 a breakout is within reach",
+    "RSI at 71, so it is not yet stretched",
+    "Ranges are narrowing into the level rather than spiking through it"
+   ],
+   "entry": 46.8,
+   "stop": 46.5,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 0.3,
+   "risk_pct": 0.64,
+   "target_2r": 47.4,
+   "target_3r": 47.7,
+   "fund_grade": "Weak",
+   "fund_notes": [
+    "Net margin -12% \u2014 currently lossmaking",
+    "Revenue growing 24% year over year",
+    "Return on equity -17% \u2014 destroying capital",
+    "Debt/equity 0.15 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:BRZE"
+  },
   {
    "ticker": "RYTM",
    "setup": "Breakout ready",
    "also": [
     "Volatility coil"
    ],
-   "price": 127.94,
-   "score": 0.688,
-   "business": "-",
+   "price": 128.0,
+   "score": 0.676,
+   "business": "Rhythm Pharmaceuticals, Inc., Healthcare, mid cap at $8.9B",
    "reasons": [
-    "Sitting 0.1% below its 52-week high \u2014 a breakout is within reach",
+    "Sitting 0.0% below its 52-week high \u2014 a breakout is within reach",
     "RSI at 68, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 128.1,
-   "stop": 127.13,
+   "entry": 128.15,
+   "stop": 127.18,
    "stop_basis": "10-day swing low",
    "risk_per_share": 0.97,
    "risk_pct": 0.76,
-   "target_2r": 130.04,
-   "target_3r": 131.01,
-   "fund_grade": "No data",
+   "target_2r": 130.09,
+   "target_3r": 131.06,
+   "fund_grade": "Weak",
    "fund_notes": [
-    "Fundamental data unavailable for this ticker"
+    "Net margin -69% \u2014 currently lossmaking",
+    "Revenue growing 80% year over year",
+    "Return on equity -78% \u2014 destroying capital",
+    "Debt/equity 0.53 \u2014 moderate leverage"
    ],
    "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:RYTM"
   },
@@ -35,14 +95,14 @@
    "ticker": "BILL",
    "setup": "Volatility coil",
    "also": [],
-   "price": 61.73,
-   "score": 0.652,
-   "business": "-",
+   "price": 61.7,
+   "score": 0.665,
+   "business": "BILL Holdings, Inc., Technology, mid cap at $5.3B",
    "reasons": [
     "Daily ranges have contracted to 43% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 6% of its 52-week high while quieting down",
+    "Holding within 7% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 43% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 36% of its 50-day average, typical of a supply pause"
    ],
    "entry": 61.76,
    "stop": 61.51,
@@ -51,64 +111,13 @@
    "risk_pct": 0.4,
    "target_2r": 62.26,
    "target_3r": 62.51,
-   "fund_grade": "No data",
+   "fund_grade": "Sound",
    "fund_notes": [
-    "Fundamental data unavailable for this ticker"
+    "Net margin 3% \u2014 thin but positive",
+    "Revenue growing 12% year over year",
+    "Debt/equity 0.57 \u2014 moderate leverage"
    ],
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:BILL"
-  },
-  {
-   "ticker": "TDC",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 33.06,
-   "score": 0.651,
-   "business": "-",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 7% above the 200-day, so the larger trend is intact",
-    "RSI at 49 \u2014 the pullback has done real work"
-   ],
-   "entry": 33.7,
-   "stop": 31.37,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 2.33,
-   "risk_pct": 6.91,
-   "target_2r": 38.36,
-   "target_3r": 40.69,
-   "fund_grade": "No data",
-   "fund_notes": [
-    "Fundamental data unavailable for this ticker"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:TDC"
-  },
-  {
-   "ticker": "COST",
-   "setup": "Volatility coil",
-   "also": [
-    "Pullback to 20-day"
-   ],
-   "price": 1053.83,
-   "score": 0.649,
-   "business": "-",
-   "reasons": [
-    "Daily ranges have contracted to 44% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 5% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 49% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 1057.38,
-   "stop": 1025.25,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 32.13,
-   "risk_pct": 3.04,
-   "target_2r": 1121.64,
-   "target_3r": 1153.77,
-   "fund_grade": "No data",
-   "fund_notes": [
-    "Fundamental data unavailable for this ticker"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:COST"
   },
   {
    "ticker": "G",
@@ -116,27 +125,140 @@
    "also": [
     "Pullback to 20-day"
    ],
-   "price": 43.27,
-   "score": 0.649,
-   "business": "-",
+   "price": 43.35,
+   "score": 0.659,
+   "business": "Genpact Limited, Technology, mid cap at $7.2B",
    "reasons": [
-    "Daily ranges have contracted to 49% of their 20-day norm \u2014 volatility is compressing",
+    "Daily ranges have contracted to 52% of their 20-day norm \u2014 volatility is compressing",
     "Holding within 8% of its 52-week high while quieting down",
     "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 49% of its 50-day average, typical of a supply pause"
+    "Volume has dried up to 45% of its 50-day average, typical of a supply pause"
    ],
-   "entry": 43.67,
-   "stop": 41.72,
+   "entry": 43.54,
+   "stop": 41.67,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 1.95,
-   "risk_pct": 4.47,
-   "target_2r": 47.57,
-   "target_3r": 49.52,
-   "fund_grade": "No data",
+   "risk_per_share": 1.87,
+   "risk_pct": 4.29,
+   "target_2r": 47.28,
+   "target_3r": 49.15,
+   "fund_grade": "Sound",
    "fund_notes": [
-    "Fundamental data unavailable for this ticker"
+    "Net margin 11% \u2014 solidly profitable",
+    "Revenue up 7% \u2014 modest growth",
+    "Return on equity 22%",
+    "Debt/equity 0.52 \u2014 moderate leverage"
    ],
    "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:G"
+  },
+  {
+   "ticker": "NBIX",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 160.65,
+   "score": 0.657,
+   "business": "Neurocrine Biosciences, Inc., Healthcare, large cap at $16.3B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 4% above the 200-day, so the larger trend is intact",
+    "RSI at 46 \u2014 the pullback has done real work"
+   ],
+   "entry": 160.94,
+   "stop": 157.42,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 3.52,
+   "risk_pct": 2.19,
+   "target_2r": 167.98,
+   "target_3r": 171.5,
+   "fund_grade": "Strong",
+   "fund_notes": [
+    "Net margin 19% \u2014 solidly profitable",
+    "Revenue growing 41% year over year",
+    "Return on equity 20%",
+    "Debt/equity 0.12 \u2014 conservative balance sheet"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:NBIX"
+  },
+  {
+   "ticker": "ROP",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 452.36,
+   "score": 0.655,
+   "business": "Roper Technologies, Inc., Technology, large cap at $44.8B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 17% above the 200-day, so the larger trend is intact",
+    "RSI at 45 \u2014 the pullback has done real work"
+   ],
+   "entry": 458.02,
+   "stop": 439.38,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 18.64,
+   "risk_pct": 4.07,
+   "target_2r": 495.3,
+   "target_3r": 513.94,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 31% \u2014 solidly profitable",
+    "Revenue up 8% \u2014 modest growth",
+    "Debt/equity 0.51 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:ROP"
+  },
+  {
+   "ticker": "FDS",
+   "setup": "Trend reset at 50-day",
+   "also": [],
+   "price": 310.12,
+   "score": 0.654,
+   "business": "FactSet Research Systems Inc., Financial Services, large cap at $10.9B",
+   "reasons": [
+    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
+    "Still 16% above the 200-day, so the larger trend is intact",
+    "RSI at 49 \u2014 the pullback has done real work"
+   ],
+   "entry": 311.63,
+   "stop": 289.78,
+   "stop_basis": "10-day swing low",
+   "risk_per_share": 21.85,
+   "risk_pct": 7.01,
+   "target_2r": 355.33,
+   "target_3r": 377.18,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 22% \u2014 solidly profitable",
+    "Revenue up 6% \u2014 modest growth",
+    "Return on equity 26%",
+    "Debt/equity 0.74 \u2014 moderate leverage"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:FDS"
+  },
+  {
+   "ticker": "VRSK",
+   "setup": "Volatility coil",
+   "also": [],
+   "price": 213.49,
+   "score": 0.653,
+   "business": "Verisk Analytics, Inc., Industrials, large cap at $27.4B",
+   "reasons": [
+    "Daily ranges have contracted to 44% of their 20-day norm \u2014 volatility is compressing",
+    "Holding within 4% of its 52-week high while quieting down",
+    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
+    "Volume has dried up to 38% of its 50-day average, typical of a supply pause"
+   ],
+   "entry": 214.77,
+   "stop": 206.58,
+   "stop_basis": "2x ATR cap",
+   "risk_per_share": 8.19,
+   "risk_pct": 3.81,
+   "target_2r": 231.15,
+   "target_3r": 239.34,
+   "fund_grade": "Sound",
+   "fund_notes": [
+    "Net margin 28% \u2014 solidly profitable",
+    "Revenue up 5% \u2014 modest growth"
+   ],
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:VRSK"
   },
   {
    "ticker": "GKOS",
@@ -144,136 +266,32 @@
    "also": [
     "Volatility coil"
    ],
-   "price": 274.43,
-   "score": 0.645,
-   "business": "-",
+   "price": 273.18,
+   "score": 0.651,
+   "business": "Glaukos Corporation, Healthcare, large cap at $16.2B",
    "reasons": [
-    "Sitting 1.8% below its 52-week high \u2014 a breakout is within reach",
-    "RSI at 63, so it is not yet stretched",
-    "Ranges are narrowing into the level rather than spiking through it"
-   ],
-   "entry": 278.74,
-   "stop": 260.56,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 18.18,
-   "risk_pct": 6.52,
-   "target_2r": 315.1,
-   "target_3r": 333.28,
-   "fund_grade": "No data",
-   "fund_notes": [
-    "Fundamental data unavailable for this ticker"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GKOS"
-  },
-  {
-   "ticker": "DEO",
-   "setup": "Trend reset at 50-day",
-   "also": [],
-   "price": 96.33,
-   "score": 0.643,
-   "business": "-",
-   "reasons": [
-    "Price has come right back to its 50-day average, a level buyers often defend in an uptrend",
-    "Still 11% above the 200-day, so the larger trend is intact",
-    "RSI at 39 \u2014 the pullback has done real work"
-   ],
-   "entry": 97.49,
-   "stop": 95.85,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 1.64,
-   "risk_pct": 1.68,
-   "target_2r": 100.77,
-   "target_3r": 102.41,
-   "fund_grade": "No data",
-   "fund_notes": [
-    "Fundamental data unavailable for this ticker"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:DEO"
-  },
-  {
-   "ticker": "VRSK",
-   "setup": "Breakout ready",
-   "also": [
-    "Volatility coil"
-   ],
-   "price": 214.3,
-   "score": 0.639,
-   "business": "-",
-   "reasons": [
-    "Sitting 3.7% below its 52-week high \u2014 a breakout is within reach",
+    "Sitting 2.2% below its 52-week high \u2014 a breakout is within reach",
     "RSI at 61, so it is not yet stretched",
     "Ranges are narrowing into the level rather than spiking through it"
    ],
-   "entry": 215.96,
-   "stop": 207.02,
+   "entry": 275.4,
+   "stop": 258.99,
    "stop_basis": "2x ATR cap",
-   "risk_per_share": 8.94,
-   "risk_pct": 4.14,
-   "target_2r": 233.84,
-   "target_3r": 242.78,
-   "fund_grade": "No data",
+   "risk_per_share": 16.41,
+   "risk_pct": 5.96,
+   "target_2r": 308.22,
+   "target_3r": 324.63,
+   "fund_grade": "Weak",
    "fund_notes": [
-    "Fundamental data unavailable for this ticker"
+    "Net margin -25% \u2014 currently lossmaking",
+    "Revenue growing 58% year over year",
+    "Return on equity -23% \u2014 destroying capital",
+    "Debt/equity 0.15 \u2014 conservative balance sheet"
    ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:VRSK"
-  },
-  {
-   "ticker": "PRAX",
-   "setup": "Pullback to 20-day",
-   "also": [
-    "Trend reset at 50-day"
-   ],
-   "price": 331.08,
-   "score": 0.635,
-   "business": "-",
-   "reasons": [
-    "Trading 4% above its 200-day average, so the long-term trend is up",
-    "Now 1.5% above its 50-day average \u2014 closer to support than to a chase",
-    "RSI at 46 \u2014 cooled off without breaking down",
-    "Outperforming SPY by 22.3% over 60 days"
-   ],
-   "entry": 333.26,
-   "stop": 305.3,
-   "stop_basis": "10-day swing low",
-   "risk_per_share": 27.96,
-   "risk_pct": 8.39,
-   "target_2r": 389.18,
-   "target_3r": 417.14,
-   "fund_grade": "No data",
-   "fund_notes": [
-    "Fundamental data unavailable for this ticker"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:PRAX"
-  },
-  {
-   "ticker": "SPGI",
-   "setup": "Volatility coil",
-   "also": [],
-   "price": 469.74,
-   "score": 0.635,
-   "business": "-",
-   "reasons": [
-    "Daily ranges have contracted to 48% of their 20-day norm \u2014 volatility is compressing",
-    "Holding within 8% of its 52-week high while quieting down",
-    "Tight action near highs often precedes an expansion, though the direction is not predetermined",
-    "Volume has dried up to 46% of its 50-day average, typical of a supply pause"
-   ],
-   "entry": 473.63,
-   "stop": 456.27,
-   "stop_basis": "2x ATR cap",
-   "risk_per_share": 17.36,
-   "risk_pct": 3.67,
-   "target_2r": 508.35,
-   "target_3r": 525.71,
-   "fund_grade": "No data",
-   "fund_notes": [
-    "Fundamental data unavailable for this ticker"
-   ],
-   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:SPGI"
+   "tv_url": "https://www.tradingview.com/chart/?symbol=NYSE:GKOS"
   }
  ],
  "past_runs": [
-  "2026-10-09",
   "2026-10-10",
   "2026-10-13",
   "2026-10-14",
@@ -332,6 +350,7 @@
   "2026-12-26",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ]
 }
